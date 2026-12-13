@@ -73,5 +73,11 @@ anterior, de modo que sólo el último push ocupa los runners.
 
 ## Evidencias
 
-`evidencia/` recoge la ejecución real: estado de los jobs, logs de las etapas
-build/test/deploy y el enlace al run y a la release publicada.
+`evidencia/` recoge la ejecución real:
+
+- Run: https://github.com/C-Agudo/pipeline-cicd-github-actions/actions/runs/49124800726
+  (build, test py3.11/3.12/3.13 y deploy en `success`).
+- Release desplegada: https://github.com/C-Agudo/pipeline-cicd-github-actions/releases/tag/v1.0.0-1
+- Ficheros: `run.png` y `job-build.png` / `job-test-py3.*.png` / `job-deploy.png`
+  (capturas del pipeline), `logs.txt` (log completo, 1284 líneas),
+  `resumen.md`, `run.json`, `jobs.tsv`, `release.txt`.

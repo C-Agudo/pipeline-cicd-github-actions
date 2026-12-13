@@ -1,0 +1,1284 @@
+build	Set up job	﻿2026-12-13T14:59:25.9456412Z Current runner version: '2.338.2'
+build	Set up job	2026-12-13T14:59:25.9475122Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-13T14:59:25.9475868Z Hosted Compute Agent
+build	Set up job	2026-12-13T14:59:25.9476296Z Version: 20261111.635
+build	Set up job	2026-12-13T14:59:25.9476749Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-13T14:59:25.9477665Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-13T14:59:25.9478223Z Worker ID: {6f387a9d-d659-4e26-849d-4b7cc86196d2}
+build	Set up job	2026-12-13T14:59:25.9478710Z Region: us-west-2
+build	Set up job	2026-12-13T14:59:25.9479120Z Cloud: AWS
+build	Set up job	2026-12-13T14:59:25.9479493Z ##[endgroup]
+build	Set up job	2026-12-13T14:59:25.9480618Z ##[group]Operating System
+build	Set up job	2026-12-13T14:59:25.9481076Z Ubuntu
+build	Set up job	2026-12-13T14:59:25.9481456Z 26.04.1
+build	Set up job	2026-12-13T14:59:25.9481832Z LTS
+build	Set up job	2026-12-13T14:59:25.9482194Z ##[endgroup]
+build	Set up job	2026-12-13T14:59:25.9482594Z ##[group]Runner Image
+build	Set up job	2026-12-13T14:59:25.9483013Z Image: ubuntu-26.04
+build	Set up job	2026-12-13T14:59:25.9483409Z Version: 20261129.15.1
+build	Set up job	2026-12-13T14:59:25.9484328Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-13T14:59:25.9485564Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+build	Set up job	2026-12-13T14:59:25.9486240Z ##[endgroup]
+build	Set up job	2026-12-13T14:59:25.9487021Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-13T14:59:25.9489000Z Contents: read
+build	Set up job	2026-12-13T14:59:25.9489441Z Metadata: read
+build	Set up job	2026-12-13T14:59:25.9489857Z ##[endgroup]
+build	Set up job	2026-12-13T14:59:25.9491365Z Secret source: Actions
+build	Set up job	2026-12-13T14:59:25.9492032Z Cache mode: write
+build	Set up job	2026-12-13T14:59:25.9492575Z Prepare workflow directory
+build	Set up job	2026-12-13T14:59:25.9753692Z Prepare all required actions
+build	Set up job	2026-12-13T14:59:25.9803660Z Getting action download info
+build	Set up job	2026-12-13T14:59:26.4211910Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-13T14:59:27.4460180Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+build	Set up job	2026-12-13T14:59:27.7286654Z Complete job name: build
+build	Checkout	﻿2026-12-13T14:59:27.7900038Z ##[group]Run actions/checkout@v4
+build	Checkout	2026-12-13T14:59:27.7900823Z with:
+build	Checkout	2026-12-13T14:59:27.7901338Z   repository: C-Agudo/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:27.7904580Z   token: ***
+build	Checkout	2026-12-13T14:59:27.7904998Z   ssh-strict: true
+build	Checkout	2026-12-13T14:59:27.7905462Z   ssh-user: git
+build	Checkout	2026-12-13T14:59:27.7906051Z   persist-credentials: true
+build	Checkout	2026-12-13T14:59:27.7906612Z   clean: true
+build	Checkout	2026-12-13T14:59:27.7907051Z   sparse-checkout-cone-mode: true
+build	Checkout	2026-12-13T14:59:27.7907783Z   fetch-depth: 1
+build	Checkout	2026-12-13T14:59:27.7908214Z   fetch-tags: false
+build	Checkout	2026-12-13T14:59:27.7908637Z   show-progress: true
+build	Checkout	2026-12-13T14:59:27.7909111Z   lfs: false
+build	Checkout	2026-12-13T14:59:27.7909517Z   submodules: false
+build	Checkout	2026-12-13T14:59:27.7909946Z   set-safe-directory: true
+build	Checkout	2026-12-13T14:59:27.7910427Z   allow-unsafe-pr-checkout: false
+build	Checkout	2026-12-13T14:59:27.7911098Z env:
+build	Checkout	2026-12-13T14:59:27.7911534Z   PYTHONUNBUFFERED: 1
+build	Checkout	2026-12-13T14:59:27.7911985Z   PYTHONDONTWRITEBYTECODE: 1
+build	Checkout	2026-12-13T14:59:27.7912445Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:28.9631127Z Syncing repository: C-Agudo/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:28.9634448Z ##[group]Getting Git version info
+build	Checkout	2026-12-13T14:59:28.9636462Z Working directory is '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+build	Checkout	2026-12-13T14:59:28.9639597Z [command]/usr/bin/git version
+build	Checkout	2026-12-13T14:59:28.9640675Z git version 2.56.1
+build	Checkout	2026-12-13T14:59:28.9644170Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:28.9650832Z Temporarily overriding HOME='/home/runner/work/_temp/76632bdf-0e63-4032-85ad-93d46db66828' before making global git config changes
+build	Checkout	2026-12-13T14:59:28.9653286Z Adding repository directory to the temporary git global config as a safe directory
+build	Checkout	2026-12-13T14:59:28.9655944Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:28.9688648Z Deleting the contents of '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+build	Checkout	2026-12-13T14:59:28.9691825Z ##[group]Initializing the repository
+build	Checkout	2026-12-13T14:59:28.9695629Z [command]/usr/bin/git init /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:29.0294163Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Checkout	2026-12-13T14:59:29.0304137Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Checkout	2026-12-13T14:59:29.0306770Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Checkout	2026-12-13T14:59:29.0309148Z hint: call:
+build	Checkout	2026-12-13T14:59:29.0318908Z hint:
+build	Checkout	2026-12-13T14:59:29.0320309Z hint: 	git config --global init.defaultBranch <name>
+build	Checkout	2026-12-13T14:59:29.0321859Z hint:
+build	Checkout	2026-12-13T14:59:29.0323215Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Checkout	2026-12-13T14:59:29.0325504Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Checkout	2026-12-13T14:59:29.0327149Z hint:
+build	Checkout	2026-12-13T14:59:29.0328460Z hint: 	git branch -m <name>
+build	Checkout	2026-12-13T14:59:29.0329764Z hint:
+build	Checkout	2026-12-13T14:59:29.0331438Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Checkout	2026-12-13T14:59:29.0334833Z Initialized empty Git repository in /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/.git/
+build	Checkout	2026-12-13T14:59:29.0339963Z [command]/usr/bin/git remote add origin https://github.com/C-Agudo/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:29.0372527Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.0374190Z ##[group]Disabling automatic garbage collection
+build	Checkout	2026-12-13T14:59:29.0375606Z [command]/usr/bin/git config --local gc.auto 0
+build	Checkout	2026-12-13T14:59:29.0405429Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.0407460Z ##[group]Setting up auth
+build	Checkout	2026-12-13T14:59:29.0409020Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Checkout	2026-12-13T14:59:29.0433461Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Checkout	2026-12-13T14:59:29.4022309Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Checkout	2026-12-13T14:59:29.4045156Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Checkout	2026-12-13T14:59:29.4223544Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Checkout	2026-12-13T14:59:29.4247954Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Checkout	2026-12-13T14:59:29.4423287Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Checkout	2026-12-13T14:59:29.4450273Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.4450827Z ##[group]Fetching the repository
+build	Checkout	2026-12-13T14:59:29.4455856Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1409363fc3b0fdf05106ca1d323e41513db36aca:refs/remotes/origin/main
+build	Checkout	2026-12-13T14:59:29.8484586Z From https://github.com/C-Agudo/pipeline-cicd-github-actions
+build	Checkout	2026-12-13T14:59:29.8485319Z  * [new ref]         1409363fc3b0fdf05106ca1d323e41513db36aca -> origin/main
+build	Checkout	2026-12-13T14:59:29.8488382Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.8488888Z ##[group]Determining the checkout info
+build	Checkout	2026-12-13T14:59:29.8491039Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.8496596Z [command]/usr/bin/git sparse-checkout disable
+build	Checkout	2026-12-13T14:59:29.8538867Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Checkout	2026-12-13T14:59:29.8560154Z ##[group]Checking out the ref
+build	Checkout	2026-12-13T14:59:29.8562615Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build	Checkout	2026-12-13T14:59:29.8656037Z Switched to a new branch 'main'
+build	Checkout	2026-12-13T14:59:29.8661044Z branch 'main' set up to track 'origin/main'.
+build	Checkout	2026-12-13T14:59:29.8665368Z ##[endgroup]
+build	Checkout	2026-12-13T14:59:29.8695636Z [command]/usr/bin/git log -1 --format=%H
+build	Checkout	2026-12-13T14:59:29.8711750Z 1409363fc3b0fdf05106ca1d323e41513db36aca
+build	Prepare toolchain	﻿2026-12-13T14:59:29.8920326Z Prepare all required actions
+build	Prepare toolchain	2026-12-13T14:59:29.8921008Z Getting action download info
+build	Prepare toolchain	2026-12-13T14:59:30.1119363Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+build	Prepare toolchain	2026-12-13T14:59:30.2599462Z ##[group]Run ./.github/actions/setup-app
+build	Prepare toolchain	2026-12-13T14:59:30.2599816Z with:
+build	Prepare toolchain	2026-12-13T14:59:30.2600080Z   python-version: 3.12
+build	Prepare toolchain	2026-12-13T14:59:30.2600462Z env:
+build	Prepare toolchain	2026-12-13T14:59:30.2600724Z   PYTHONUNBUFFERED: 1
+build	Prepare toolchain	2026-12-13T14:59:30.2600965Z   PYTHONDONTWRITEBYTECODE: 1
+build	Prepare toolchain	2026-12-13T14:59:30.2601292Z ##[endgroup]
+build	Prepare toolchain	2026-12-13T14:59:30.2672144Z ##[start-action display=Install Python 3.12;id=prepare.__actions_setup-python]
+build	Prepare toolchain	2026-12-13T14:59:30.2740956Z ##[group]Run actions/setup-python@v5
+build	Prepare toolchain	2026-12-13T14:59:30.2741258Z with:
+build	Prepare toolchain	2026-12-13T14:59:30.2741506Z   python-version: 3.12
+build	Prepare toolchain	2026-12-13T14:59:30.2741742Z   check-latest: false
+build	Prepare toolchain	2026-12-13T14:59:30.2743588Z   token: ***
+build	Prepare toolchain	2026-12-13T14:59:30.2743849Z   update-environment: true
+build	Prepare toolchain	2026-12-13T14:59:30.2744092Z   allow-prereleases: false
+build	Prepare toolchain	2026-12-13T14:59:30.2744429Z   freethreaded: false
+build	Prepare toolchain	2026-12-13T14:59:30.2744634Z env:
+build	Prepare toolchain	2026-12-13T14:59:30.2744840Z   PYTHONUNBUFFERED: 1
+build	Prepare toolchain	2026-12-13T14:59:30.2745082Z   PYTHONDONTWRITEBYTECODE: 1
+build	Prepare toolchain	2026-12-13T14:59:30.2745321Z ##[endgroup]
+build	Prepare toolchain	2026-12-13T14:59:30.3771263Z ##[group]Installed versions
+build	Prepare toolchain	2026-12-13T14:59:30.4827081Z (node:2363) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Prepare toolchain	2026-12-13T14:59:30.4828309Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Prepare toolchain	2026-12-13T14:59:30.4828994Z Successfully set up CPython (3.12.16)
+build	Prepare toolchain	2026-12-13T14:59:30.4829768Z ##[endgroup]
+build	Prepare toolchain	2026-12-13T14:59:30.4911380Z ##[end-action id=prepare.__actions_setup-python;outcome=success;conclusion=success;duration_ms=223]
+build	Prepare toolchain	2026-12-13T14:59:30.4914092Z ##[start-action display=Resolve application version;id=prepare.resolve]
+build	Prepare toolchain	2026-12-13T14:59:30.4948287Z ##[group]Run set -euo pipefail
+build	Prepare toolchain	2026-12-13T14:59:30.4948876Z ^[[36;1mset -euo pipefail^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4949277Z ^[[36;1mecho "::group::Toolchain"^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4949697Z ^[[36;1mpython -V^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4950060Z ^[[36;1mecho "::endgroup::"^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4950491Z ^[[36;1mversion="$(python -c 'import app; print(app.__version__)')"^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4951104Z ^[[36;1mecho "version=${version}" >> "$GITHUB_OUTPUT"^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4951509Z ^[[36;1mecho "application version: ${version}"^[[0m
+build	Prepare toolchain	2026-12-13T14:59:30.4980709Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Prepare toolchain	2026-12-13T14:59:30.4981114Z env:
+build	Prepare toolchain	2026-12-13T14:59:30.4981391Z   PYTHONUNBUFFERED: 1
+build	Prepare toolchain	2026-12-13T14:59:30.4981666Z   PYTHONDONTWRITEBYTECODE: 1
+build	Prepare toolchain	2026-12-13T14:59:30.4982008Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Prepare toolchain	2026-12-13T14:59:30.4982472Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Prepare toolchain	2026-12-13T14:59:30.4982877Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Prepare toolchain	2026-12-13T14:59:30.4983221Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Prepare toolchain	2026-12-13T14:59:30.4983592Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Prepare toolchain	2026-12-13T14:59:30.4983941Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Prepare toolchain	2026-12-13T14:59:30.4984233Z ##[endgroup]
+build	Prepare toolchain	2026-12-13T14:59:30.5048619Z ##[group]Toolchain
+build	Prepare toolchain	2026-12-13T14:59:30.6419904Z Python 3.12.16
+build	Prepare toolchain	2026-12-13T14:59:30.6421254Z ##[endgroup]
+build	Prepare toolchain	2026-12-13T14:59:30.7202599Z application version: 1.0.0
+build	Prepare toolchain	2026-12-13T14:59:30.7226084Z ##[end-action id=prepare.resolve;outcome=success;conclusion=success;duration_ms=231]
+build	Validate sources	﻿2026-12-13T14:59:30.7272696Z ##[group]Run set -euo pipefail
+build	Validate sources	2026-12-13T14:59:30.7273018Z ^[[36;1mset -euo pipefail^[[0m
+build	Validate sources	2026-12-13T14:59:30.7273298Z ^[[36;1mecho "::group::Byte-compile app and tests"^[[0m
+build	Validate sources	2026-12-13T14:59:30.7273612Z ^[[36;1mpython -m compileall -q app tests^[[0m
+build	Validate sources	2026-12-13T14:59:30.7273908Z ^[[36;1mecho "::endgroup::"^[[0m
+build	Validate sources	2026-12-13T14:59:30.7274157Z ^[[36;1mecho "sources validated"^[[0m
+build	Validate sources	2026-12-13T14:59:30.7292388Z shell: /usr/bin/bash -e {0}
+build	Validate sources	2026-12-13T14:59:30.7292742Z env:
+build	Validate sources	2026-12-13T14:59:30.7293102Z   PYTHONUNBUFFERED: 1
+build	Validate sources	2026-12-13T14:59:30.7293350Z   PYTHONDONTWRITEBYTECODE: 1
+build	Validate sources	2026-12-13T14:59:30.7293669Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Validate sources	2026-12-13T14:59:30.7294060Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Validate sources	2026-12-13T14:59:30.7294424Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Validate sources	2026-12-13T14:59:30.7294788Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Validate sources	2026-12-13T14:59:30.7295123Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Validate sources	2026-12-13T14:59:30.7295574Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Validate sources	2026-12-13T14:59:30.7295869Z ##[endgroup]
+build	Validate sources	2026-12-13T14:59:30.7331153Z ##[group]Byte-compile app and tests
+build	Validate sources	2026-12-13T14:59:31.1423425Z ##[endgroup]
+build	Validate sources	2026-12-13T14:59:31.1424354Z sources validated
+build	Package application	﻿2026-12-13T14:59:31.1450555Z ##[group]Run set -euo pipefail
+build	Package application	2026-12-13T14:59:31.1450877Z ^[[36;1mset -euo pipefail^[[0m
+build	Package application	2026-12-13T14:59:31.1451118Z ^[[36;1mmkdir -p dist^[[0m
+build	Package application	2026-12-13T14:59:31.1451408Z ^[[36;1mpython -m zipfile -c dist/app.zip app^[[0m
+build	Package application	2026-12-13T14:59:31.1451723Z ^[[36;1msha256sum dist/app.zip | tee dist/app.zip.sha256^[[0m
+build	Package application	2026-12-13T14:59:31.1469313Z shell: /usr/bin/bash -e {0}
+build	Package application	2026-12-13T14:59:31.1469614Z env:
+build	Package application	2026-12-13T14:59:31.1469889Z   PYTHONUNBUFFERED: 1
+build	Package application	2026-12-13T14:59:31.1470130Z   PYTHONDONTWRITEBYTECODE: 1
+build	Package application	2026-12-13T14:59:31.1470425Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Package application	2026-12-13T14:59:31.1470811Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Package application	2026-12-13T14:59:31.1471193Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Package application	2026-12-13T14:59:31.1471550Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Package application	2026-12-13T14:59:31.1471904Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Package application	2026-12-13T14:59:31.1472234Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Package application	2026-12-13T14:59:31.1472638Z ##[endgroup]
+build	Package application	2026-12-13T14:59:31.2618956Z 360900293df96b4d0d3552a86dbcce9ae3345f3b2764ffb29551a690742cdbd9  dist/app.zip
+build	Publish build summary	﻿2026-12-13T14:59:31.2650711Z ##[group]Run set -euo pipefail
+build	Publish build summary	2026-12-13T14:59:31.2651033Z ^[[36;1mset -euo pipefail^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2651293Z ^[[36;1m{^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2651504Z ^[[36;1m  echo "### Build"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2651733Z ^[[36;1m  echo ""^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2651976Z ^[[36;1m  echo "| Field | Value |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2652231Z ^[[36;1m  echo "| --- | --- |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2652475Z ^[[36;1m  echo "| version | \`1.0.0\` |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2652760Z ^[[36;1m  echo "| artifact | \`app.zip\` |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2653081Z ^[[36;1m  echo "| sha256 | \`$(cut -d' ' -f1 dist/app.zip.sha256)\` |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2653430Z ^[[36;1m  echo "| commit | \`${GITHUB_SHA}\` |"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2653735Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+build	Publish build summary	2026-12-13T14:59:31.2672158Z shell: /usr/bin/bash -e {0}
+build	Publish build summary	2026-12-13T14:59:31.2672434Z env:
+build	Publish build summary	2026-12-13T14:59:31.2672656Z   PYTHONUNBUFFERED: 1
+build	Publish build summary	2026-12-13T14:59:31.2672912Z   PYTHONDONTWRITEBYTECODE: 1
+build	Publish build summary	2026-12-13T14:59:31.2673227Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Publish build summary	2026-12-13T14:59:31.2673725Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Publish build summary	2026-12-13T14:59:31.2674097Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Publish build summary	2026-12-13T14:59:31.2674438Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Publish build summary	2026-12-13T14:59:31.2674804Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Publish build summary	2026-12-13T14:59:31.2675141Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Publish build summary	2026-12-13T14:59:31.2675453Z ##[endgroup]
+build	Upload artefact	﻿2026-12-13T14:59:31.2776017Z ##[group]Run actions/upload-artifact@v4
+build	Upload artefact	2026-12-13T14:59:31.2776311Z with:
+build	Upload artefact	2026-12-13T14:59:31.2776507Z   name: app-bundle
+build	Upload artefact	2026-12-13T14:59:31.2776704Z   path: dist/app.zip
+build	Upload artefact	2026-12-13T14:59:31.2776934Z   if-no-files-found: error
+build	Upload artefact	2026-12-13T14:59:31.2777344Z   retention-days: 7
+build	Upload artefact	2026-12-13T14:59:31.2777621Z   compression-level: 6
+build	Upload artefact	2026-12-13T14:59:31.2777844Z   overwrite: false
+build	Upload artefact	2026-12-13T14:59:31.2778077Z   include-hidden-files: false
+build	Upload artefact	2026-12-13T14:59:31.2778418Z env:
+build	Upload artefact	2026-12-13T14:59:31.2778616Z   PYTHONUNBUFFERED: 1
+build	Upload artefact	2026-12-13T14:59:31.2778899Z   PYTHONDONTWRITEBYTECODE: 1
+build	Upload artefact	2026-12-13T14:59:31.2779192Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Upload artefact	2026-12-13T14:59:31.2779563Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Upload artefact	2026-12-13T14:59:31.2779926Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Upload artefact	2026-12-13T14:59:31.2780258Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Upload artefact	2026-12-13T14:59:31.2780633Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Upload artefact	2026-12-13T14:59:31.2781024Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Upload artefact	2026-12-13T14:59:31.2781334Z ##[endgroup]
+build	Upload artefact	2026-12-13T14:59:31.3975154Z (node:2384) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Upload artefact	2026-12-13T14:59:31.3975939Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Upload artefact	2026-12-13T14:59:31.4006883Z With the provided path, there will be 1 file uploaded
+build	Upload artefact	2026-12-13T14:59:31.4010613Z Artifact name is valid!
+build	Upload artefact	2026-12-13T14:59:31.4011309Z Root directory input is valid!
+build	Upload artefact	2026-12-13T14:59:31.9261503Z Beginning upload of artifact content to blob storage
+build	Upload artefact	2026-12-13T14:59:31.9430831Z (node:2384) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Upload artefact	2026-12-13T14:59:32.2692098Z Uploaded bytes 6912
+build	Upload artefact	2026-12-13T14:59:32.3616450Z Finished uploading artifact content to blob storage!
+build	Upload artefact	2026-12-13T14:59:32.3618148Z SHA256 digest of uploaded artifact zip is 8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0
+build	Upload artefact	2026-12-13T14:59:32.3619087Z Finalizing artifact upload
+build	Upload artefact	2026-12-13T14:59:32.7450018Z Artifact app-bundle.zip successfully finalized. Artifact ID 16680431862
+build	Upload artefact	2026-12-13T14:59:32.7450704Z Artifact app-bundle has been successfully uploaded! Final size is 6912 bytes. Artifact ID is 16680431862
+build	Upload artefact	2026-12-13T14:59:32.7454174Z Artifact download URL: https://github.com/C-Agudo/pipeline-cicd-github-actions/actions/runs/49124800726/artifacts/16680431862
+build	Post Prepare toolchain	﻿2026-12-13T14:59:32.7583163Z Post job cleanup.
+build	Post Prepare toolchain	2026-12-13T14:59:32.7588878Z ##[start-action display=Install Python 3.12;id=__9c314be9-6cc7-4ab8-9c06-fc177967b9fb.__actions_setup-python]
+build	Post Prepare toolchain	2026-12-13T14:59:32.7622982Z Post job cleanup.
+build	Post Prepare toolchain	2026-12-13T14:59:32.8514506Z (node:2396) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Post Prepare toolchain	2026-12-13T14:59:32.8515267Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Post Prepare toolchain	2026-12-13T14:59:32.8561183Z ##[end-action id=__9c314be9-6cc7-4ab8-9c06-fc177967b9fb.__actions_setup-python;outcome=success;conclusion=success;duration_ms=97]
+build	Post Checkout	﻿2026-12-13T14:59:32.8626544Z Post job cleanup.
+build	Post Checkout	2026-12-13T14:59:32.9282445Z [command]/usr/bin/git version
+build	Post Checkout	2026-12-13T14:59:32.9318832Z git version 2.56.1
+build	Post Checkout	2026-12-13T14:59:32.9349202Z Temporarily overriding HOME='/home/runner/work/_temp/9ad81883-766f-4df7-98bf-da67839190d1' before making global git config changes
+build	Post Checkout	2026-12-13T14:59:32.9349929Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Checkout	2026-12-13T14:59:32.9353723Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+build	Post Checkout	2026-12-13T14:59:32.9386484Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Checkout	2026-12-13T14:59:32.9413483Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Checkout	2026-12-13T14:59:32.9612635Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Checkout	2026-12-13T14:59:32.9629019Z http.https://github.com/.extraheader
+build	Post Checkout	2026-12-13T14:59:32.9638324Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Checkout	2026-12-13T14:59:32.9661109Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Checkout	2026-12-13T14:59:32.9856954Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Checkout	2026-12-13T14:59:32.9878944Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	﻿2026-12-13T14:59:33.0162083Z Evaluate and set job outputs
+build	Complete job	2026-12-13T14:59:33.0166841Z Set output 'version'
+build	Complete job	2026-12-13T14:59:33.0168685Z Cleaning up orphan processes
+build	Complete job	2026-12-13T14:59:33.0422546Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (py3.13)	Set up job	﻿2026-12-13T14:59:38.9187252Z Current runner version: '2.338.2'
+test (py3.13)	Set up job	2026-12-13T14:59:38.9209712Z ##[group]Runner Image Provisioner
+test (py3.13)	Set up job	2026-12-13T14:59:38.9210502Z Hosted Compute Agent
+test (py3.13)	Set up job	2026-12-13T14:59:38.9210970Z Version: 20261111.635
+test (py3.13)	Set up job	2026-12-13T14:59:38.9211565Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.13)	Set up job	2026-12-13T14:59:38.9212235Z Build Date: 2026-11-11T01:49:01Z
+test (py3.13)	Set up job	2026-12-13T14:59:38.9213282Z Worker ID: {6c491709-c604-46ac-9e81-66713ce78234}
+test (py3.13)	Set up job	2026-12-13T14:59:38.9214141Z Region: eastus2
+test (py3.13)	Set up job	2026-12-13T14:59:38.9214773Z Cloud: Azure
+test (py3.13)	Set up job	2026-12-13T14:59:38.9215443Z ##[endgroup]
+test (py3.13)	Set up job	2026-12-13T14:59:38.9216941Z ##[group]Operating System
+test (py3.13)	Set up job	2026-12-13T14:59:38.9217602Z Ubuntu
+test (py3.13)	Set up job	2026-12-13T14:59:38.9218058Z 26.04.1
+test (py3.13)	Set up job	2026-12-13T14:59:38.9218487Z LTS
+test (py3.13)	Set up job	2026-12-13T14:59:38.9218954Z ##[endgroup]
+test (py3.13)	Set up job	2026-12-13T14:59:38.9219418Z ##[group]Runner Image
+test (py3.13)	Set up job	2026-12-13T14:59:38.9219940Z Image: ubuntu-26.04
+test (py3.13)	Set up job	2026-12-13T14:59:38.9220490Z Version: 20261129.15.1
+test (py3.13)	Set up job	2026-12-13T14:59:38.9221347Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.13)	Set up job	2026-12-13T14:59:38.9223485Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+test (py3.13)	Set up job	2026-12-13T14:59:38.9224290Z ##[endgroup]
+test (py3.13)	Set up job	2026-12-13T14:59:38.9225278Z ##[group]GITHUB_TOKEN Permissions
+test (py3.13)	Set up job	2026-12-13T14:59:38.9227216Z Contents: read
+test (py3.13)	Set up job	2026-12-13T14:59:38.9227754Z Metadata: read
+test (py3.13)	Set up job	2026-12-13T14:59:38.9228242Z ##[endgroup]
+test (py3.13)	Set up job	2026-12-13T14:59:38.9230475Z Secret source: Actions
+test (py3.13)	Set up job	2026-12-13T14:59:38.9231244Z Cache mode: write
+test (py3.13)	Set up job	2026-12-13T14:59:38.9232085Z Prepare workflow directory
+test (py3.13)	Set up job	2026-12-13T14:59:38.9555098Z Prepare all required actions
+test (py3.13)	Set up job	2026-12-13T14:59:38.9612051Z Getting action download info
+test (py3.13)	Set up job	2026-12-13T14:59:39.2019358Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.13)	Set up job	2026-12-13T14:59:39.2792021Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+test (py3.13)	Set up job	2026-12-13T14:59:39.5231866Z Complete job name: test (py3.13)
+test (py3.13)	Checkout	﻿2026-12-13T14:59:39.5963307Z ##[group]Run actions/checkout@v4
+test (py3.13)	Checkout	2026-12-13T14:59:39.5964086Z with:
+test (py3.13)	Checkout	2026-12-13T14:59:39.5964512Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:39.5967904Z   token: ***
+test (py3.13)	Checkout	2026-12-13T14:59:39.5968267Z   ssh-strict: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5968632Z   ssh-user: git
+test (py3.13)	Checkout	2026-12-13T14:59:39.5969007Z   persist-credentials: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5969411Z   clean: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5969788Z   sparse-checkout-cone-mode: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5970214Z   fetch-depth: 1
+test (py3.13)	Checkout	2026-12-13T14:59:39.5970570Z   fetch-tags: false
+test (py3.13)	Checkout	2026-12-13T14:59:39.5970934Z   show-progress: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5971302Z   lfs: false
+test (py3.13)	Checkout	2026-12-13T14:59:39.5971650Z   submodules: false
+test (py3.13)	Checkout	2026-12-13T14:59:39.5972020Z   set-safe-directory: true
+test (py3.13)	Checkout	2026-12-13T14:59:39.5972438Z   allow-unsafe-pr-checkout: false
+test (py3.13)	Checkout	2026-12-13T14:59:39.5973118Z env:
+test (py3.13)	Checkout	2026-12-13T14:59:39.5973466Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Checkout	2026-12-13T14:59:39.5973861Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Checkout	2026-12-13T14:59:39.5974277Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.0700639Z Syncing repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:40.0703920Z ##[group]Getting Git version info
+test (py3.13)	Checkout	2026-12-13T14:59:40.0705407Z Working directory is '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.13)	Checkout	2026-12-13T14:59:40.0707485Z [command]/usr/bin/git version
+test (py3.13)	Checkout	2026-12-13T14:59:40.0708292Z git version 2.56.1
+test (py3.13)	Checkout	2026-12-13T14:59:40.0722170Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.0736043Z Temporarily overriding HOME='/home/runner/work/_temp/b39c6e9c-1408-4cc2-9288-475060275787' before making global git config changes
+test (py3.13)	Checkout	2026-12-13T14:59:40.0738202Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.13)	Checkout	2026-12-13T14:59:40.0741091Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:40.1396955Z Deleting the contents of '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.13)	Checkout	2026-12-13T14:59:40.1400724Z ##[group]Initializing the repository
+test (py3.13)	Checkout	2026-12-13T14:59:40.1405265Z [command]/usr/bin/git init /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:40.1503369Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.13)	Checkout	2026-12-13T14:59:40.1504500Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.13)	Checkout	2026-12-13T14:59:40.1505317Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.13)	Checkout	2026-12-13T14:59:40.1505988Z hint: call:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1506352Z hint:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1506815Z hint: 	git config --global init.defaultBranch <name>
+test (py3.13)	Checkout	2026-12-13T14:59:40.1507355Z hint:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1507857Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.13)	Checkout	2026-12-13T14:59:40.1508647Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1509292Z hint:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1509684Z hint: 	git branch -m <name>
+test (py3.13)	Checkout	2026-12-13T14:59:40.1510094Z hint:
+test (py3.13)	Checkout	2026-12-13T14:59:40.1510635Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.13)	Checkout	2026-12-13T14:59:40.1515687Z Initialized empty Git repository in /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/.git/
+test (py3.13)	Checkout	2026-12-13T14:59:40.1524748Z [command]/usr/bin/git remote add origin https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:40.1587526Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.1588256Z ##[group]Disabling automatic garbage collection
+test (py3.13)	Checkout	2026-12-13T14:59:40.1590436Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.13)	Checkout	2026-12-13T14:59:40.1619656Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.1620325Z ##[group]Setting up auth
+test (py3.13)	Checkout	2026-12-13T14:59:40.1624765Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.13)	Checkout	2026-12-13T14:59:40.1652671Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.13)	Checkout	2026-12-13T14:59:40.2050151Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.13)	Checkout	2026-12-13T14:59:40.2085025Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.13)	Checkout	2026-12-13T14:59:40.2326366Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.13)	Checkout	2026-12-13T14:59:40.2359553Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.13)	Checkout	2026-12-13T14:59:40.2604096Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.13)	Checkout	2026-12-13T14:59:40.2639761Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.2641026Z ##[group]Fetching the repository
+test (py3.13)	Checkout	2026-12-13T14:59:40.2649563Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1409363fc3b0fdf05106ca1d323e41513db36aca:refs/remotes/origin/main
+test (py3.13)	Checkout	2026-12-13T14:59:40.4805563Z From https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.13)	Checkout	2026-12-13T14:59:40.4807790Z  * [new ref]         1409363fc3b0fdf05106ca1d323e41513db36aca -> origin/main
+test (py3.13)	Checkout	2026-12-13T14:59:40.4811433Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.4812946Z ##[group]Determining the checkout info
+test (py3.13)	Checkout	2026-12-13T14:59:40.4814771Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.4818186Z [command]/usr/bin/git sparse-checkout disable
+test (py3.13)	Checkout	2026-12-13T14:59:40.4880752Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.13)	Checkout	2026-12-13T14:59:40.4919747Z ##[group]Checking out the ref
+test (py3.13)	Checkout	2026-12-13T14:59:40.4921215Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.13)	Checkout	2026-12-13T14:59:40.4986992Z Switched to a new branch 'main'
+test (py3.13)	Checkout	2026-12-13T14:59:40.4991507Z branch 'main' set up to track 'origin/main'.
+test (py3.13)	Checkout	2026-12-13T14:59:40.4997303Z ##[endgroup]
+test (py3.13)	Checkout	2026-12-13T14:59:40.5042641Z [command]/usr/bin/git log -1 --format=%H
+test (py3.13)	Checkout	2026-12-13T14:59:40.5063899Z 1409363fc3b0fdf05106ca1d323e41513db36aca
+test (py3.13)	Prepare toolchain	﻿2026-12-13T14:59:40.5384234Z Prepare all required actions
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.5386086Z Getting action download info
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.6887083Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7759623Z ##[group]Run ./.github/actions/setup-app
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7760634Z with:
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7761327Z   python-version: 3.13
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7762078Z env:
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7762749Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7763698Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7764536Z ##[endgroup]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.7921944Z ##[start-action display=Install Python 3.13;id=prepare.__actions_setup-python]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8045088Z ##[group]Run actions/setup-python@v5
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8046025Z with:
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8046714Z   python-version: 3.13
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8047495Z   check-latest: false
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8055026Z   token: ***
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8055767Z   update-environment: true
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8056611Z   allow-prereleases: false
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8057500Z   freethreaded: false
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8058242Z env:
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8058901Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8059681Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.8060503Z ##[endgroup]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9177888Z ##[group]Installed versions
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9267761Z (node:2188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9270598Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9272607Z Successfully set up CPython (3.13.18)
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9313962Z ##[endgroup]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9472687Z ##[end-action id=prepare.__actions_setup-python;outcome=success;conclusion=success;duration_ms=154]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9481599Z ##[start-action display=Resolve application version;id=prepare.resolve]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9545078Z ##[group]Run set -euo pipefail
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9546403Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9547621Z ^[[36;1mecho "::group::Toolchain"^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9548830Z ^[[36;1mpython -V^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9549861Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9551355Z ^[[36;1mversion="$(python -c 'import app; print(app.__version__)')"^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9553313Z ^[[36;1mecho "version=${version}" >> "$GITHUB_OUTPUT"^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9554850Z ^[[36;1mecho "application version: ${version}"^[[0m
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9617245Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9618825Z env:
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9620010Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9621334Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9622832Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9625015Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9627072Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9628925Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9630848Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9632611Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9633869Z ##[endgroup]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9760173Z ##[group]Toolchain
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9862673Z Python 3.13.18
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:40.9865326Z ##[endgroup]
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:41.0130970Z application version: 1.0.0
+test (py3.13)	Prepare toolchain	2026-12-13T14:59:41.0162176Z ##[end-action id=prepare.resolve;outcome=success;conclusion=success;duration_ms=67]
+test (py3.13)	Download build artefact	﻿2026-12-13T14:59:41.0292701Z ##[group]Run actions/download-artifact@v4
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0293828Z with:
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0294663Z   name: app-bundle
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0295367Z   path: dist
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0296048Z   merge-multiple: false
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0296931Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0297914Z   run-id: 49124800726
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0298611Z env:
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0299261Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0300027Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0301172Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0302450Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0303905Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0305105Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0306302Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0307510Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.0308597Z ##[endgroup]
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.1608747Z Downloading single artifact
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.1779887Z (node:2199) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.1783320Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.2975149Z Preparing to download the following artifacts:
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.2978680Z - app-bundle (ID: 16680431862, Size: 6912, Expected Digest: sha256:8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0)
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.4390844Z Redirecting to blob download url: https://productionresultssa3.blob.core.windows.net/actions-results/31af5b3a-5d76-8741-9dce-aaedc2f4f938/workflow-job-run-c7fbceed-ad1f-5a3a-866e-f32e1ac970b6/artifacts/8181606d61dd1c519af2f6759e959073b70e32468c04a3ae5ca727f7db79dda0.zip
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.4395266Z Starting download of artifact to: /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/dist
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.5100097Z (node:2199) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.5149013Z SHA256 digest of downloaded artifact is 8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.5151084Z Artifact download completed successfully.
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.5152457Z Total of 1 artifact(s) downloaded
+test (py3.13)	Download build artefact	2026-12-13T14:59:41.5153776Z Download artifact has finished successfully
+test (py3.13)	Run tests against the packaged artefact	﻿2026-12-13T14:59:41.5305875Z ##[group]Run set -euo pipefail
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5306813Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5307658Z ^[[36;1mmkdir -p unpacked^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5308599Z ^[[36;1mpython -m zipfile -e dist/app.zip unpacked^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5309842Z ^[[36;1mecho "::group::unittest (app imported from the artefact)"^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5311395Z ^[[36;1mPYTHONPATH="${PWD}/unpacked:${PWD}" python -m unittest discover -s tests -t . -v^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5312757Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5346614Z shell: /usr/bin/bash -e {0}
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5347452Z env:
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5348138Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5348936Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5349942Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5351279Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5352630Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5354032Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5355320Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5356634Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.5357686Z ##[endgroup]
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.6261122Z ##[group]unittest (app imported from the artefact)
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.9089737Z test_missing_file_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_missing_file_exits_2_and_reports_on_stderr) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:41.9554651Z test_out_of_range_top_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_out_of_range_top_exits_2_and_reports_on_stderr) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.0001822Z test_rejected_input_leaves_the_working_directory_untouched (tests.test_cli.CliRejectionTest.test_rejected_input_leaves_the_working_directory_untouched) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.0429361Z test_empty_input_renders_a_dash_for_top (tests.test_cli.CliSuccessTest.test_empty_input_renders_a_dash_for_top) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.0876570Z test_json_output_is_machine_readable (tests.test_cli.CliSuccessTest.test_json_output_is_machine_readable) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1307019Z test_prints_human_readable_report (tests.test_cli.CliSuccessTest.test_prints_human_readable_report) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1735475Z test_reads_standard_input (tests.test_cli.CliSuccessTest.test_reads_standard_input) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1736724Z test_as_dict_is_stable_and_json_ready (tests.test_textstats.AnalyzeTest.test_as_dict_is_stable_and_json_ready) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1737654Z test_counts_lines_words_characters (tests.test_textstats.AnalyzeTest.test_counts_lines_words_characters) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1738319Z test_empty_text_returns_zeroes (tests.test_textstats.AnalyzeTest.test_empty_text_returns_zeroes) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1739173Z test_frequency_ties_break_alphabetically (tests.test_textstats.AnalyzeTest.test_frequency_ties_break_alphabetically) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1740150Z test_lowercases_and_ignores_punctuation (tests.test_textstats.AnalyzeTest.test_lowercases_and_ignores_punctuation) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1740837Z test_top_limits_the_ranking (tests.test_textstats.AnalyzeTest.test_top_limits_the_ranking) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1741457Z test_top_out_of_range_is_rejected (tests.test_textstats.AnalyzeTest.test_top_out_of_range_is_rejected) ... ok
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1741822Z 
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1742038Z ----------------------------------------------------------------------
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1742377Z Ran 14 tests in 0.310s
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1742526Z 
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1753690Z OK
+test (py3.13)	Run tests against the packaged artefact	2026-12-13T14:59:42.1829151Z ##[endgroup]
+test (py3.13)	Publish test summary	﻿2026-12-13T14:59:42.1865508Z ##[group]Run set -euo pipefail
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1865842Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1866088Z ^[[36;1m{^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1866312Z ^[[36;1m  echo "### Test (Python 3.13)"^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1866601Z ^[[36;1m  echo ""^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1866850Z ^[[36;1m  echo "- application version: \`1.0.0\`"^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1867189Z ^[[36;1m  echo "- suite: \`unittest discover -s tests -t .\`"^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1867559Z ^[[36;1m  echo "- imported code: build artefact (\`dist/app.zip\`)"^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1867928Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1899172Z shell: /usr/bin/bash -e {0}
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1899451Z env:
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1899679Z   PYTHONUNBUFFERED: 1
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1899976Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1900300Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1900725Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1901140Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1901559Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1901927Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1902317Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (py3.13)	Publish test summary	2026-12-13T14:59:42.1902632Z ##[endgroup]
+test (py3.13)	Post Prepare toolchain	﻿2026-12-13T14:59:42.2046033Z Post job cleanup.
+test (py3.13)	Post Prepare toolchain	2026-12-13T14:59:42.2050558Z ##[start-action display=Install Python 3.13;id=__58995a75-d319-4718-8da1-b3301c21a2f3.__actions_setup-python]
+test (py3.13)	Post Prepare toolchain	2026-12-13T14:59:42.2124095Z Post job cleanup.
+test (py3.13)	Post Prepare toolchain	2026-12-13T14:59:42.3120140Z (node:2225) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.13)	Post Prepare toolchain	2026-12-13T14:59:42.3181847Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.13)	Post Prepare toolchain	2026-12-13T14:59:42.3189387Z ##[end-action id=__58995a75-d319-4718-8da1-b3301c21a2f3.__actions_setup-python;outcome=success;conclusion=success;duration_ms=111]
+test (py3.13)	Post Checkout	﻿2026-12-13T14:59:42.3283482Z Post job cleanup.
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4041986Z [command]/usr/bin/git version
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4084340Z git version 2.56.1
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4118309Z Temporarily overriding HOME='/home/runner/work/_temp/ede23adc-e99f-4815-8f45-3ea5d84edb29' before making global git config changes
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4119970Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4123884Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4185494Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4223240Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4574290Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4588127Z http.https://github.com/.extraheader
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4600314Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4636458Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4936520Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.13)	Post Checkout	2026-12-13T14:59:42.4967279Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.13)	Complete job	﻿2026-12-13T14:59:42.5344144Z Cleaning up orphan processes
+test (py3.13)	Complete job	2026-12-13T14:59:42.5677410Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (py3.12)	Set up job	﻿2026-12-13T14:59:39.9314164Z Current runner version: '2.338.2'
+test (py3.12)	Set up job	2026-12-13T14:59:39.9339768Z ##[group]Runner Image Provisioner
+test (py3.12)	Set up job	2026-12-13T14:59:39.9340595Z Hosted Compute Agent
+test (py3.12)	Set up job	2026-12-13T14:59:39.9341214Z Version: 20261111.635
+test (py3.12)	Set up job	2026-12-13T14:59:39.9341820Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.12)	Set up job	2026-12-13T14:59:39.9342530Z Build Date: 2026-11-11T01:49:01Z
+test (py3.12)	Set up job	2026-12-13T14:59:39.9343147Z Worker ID: {b9e5585f-69d5-4388-ac4c-53102b63082c}
+test (py3.12)	Set up job	2026-12-13T14:59:39.9343776Z Region: westus3
+test (py3.12)	Set up job	2026-12-13T14:59:39.9344337Z Cloud: Azure
+test (py3.12)	Set up job	2026-12-13T14:59:39.9344821Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-13T14:59:39.9346488Z ##[group]Operating System
+test (py3.12)	Set up job	2026-12-13T14:59:39.9347158Z Ubuntu
+test (py3.12)	Set up job	2026-12-13T14:59:39.9347940Z 26.04.1
+test (py3.12)	Set up job	2026-12-13T14:59:39.9348498Z LTS
+test (py3.12)	Set up job	2026-12-13T14:59:39.9349051Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-13T14:59:39.9349535Z ##[group]Runner Image
+test (py3.12)	Set up job	2026-12-13T14:59:39.9350114Z Image: ubuntu-26.04
+test (py3.12)	Set up job	2026-12-13T14:59:39.9350686Z Version: 20261129.15.1
+test (py3.12)	Set up job	2026-12-13T14:59:39.9351659Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.12)	Set up job	2026-12-13T14:59:39.9353237Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+test (py3.12)	Set up job	2026-12-13T14:59:39.9354546Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-13T14:59:39.9355537Z ##[group]GITHUB_TOKEN Permissions
+test (py3.12)	Set up job	2026-12-13T14:59:39.9358146Z Contents: read
+test (py3.12)	Set up job	2026-12-13T14:59:39.9358731Z Metadata: read
+test (py3.12)	Set up job	2026-12-13T14:59:39.9359277Z ##[endgroup]
+test (py3.12)	Set up job	2026-12-13T14:59:39.9361512Z Secret source: Actions
+test (py3.12)	Set up job	2026-12-13T14:59:39.9362498Z Cache mode: write
+test (py3.12)	Set up job	2026-12-13T14:59:39.9363402Z Prepare workflow directory
+test (py3.12)	Set up job	2026-12-13T14:59:39.9763491Z Prepare all required actions
+test (py3.12)	Set up job	2026-12-13T14:59:39.9837273Z Getting action download info
+test (py3.12)	Set up job	2026-12-13T14:59:40.3947944Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.12)	Set up job	2026-12-13T14:59:40.4662595Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+test (py3.12)	Set up job	2026-12-13T14:59:41.2189117Z Complete job name: test (py3.12)
+test (py3.12)	Checkout	﻿2026-12-13T14:59:41.3125821Z ##[group]Run actions/checkout@v4
+test (py3.12)	Checkout	2026-12-13T14:59:41.3127044Z with:
+test (py3.12)	Checkout	2026-12-13T14:59:41.3127948Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:41.3136811Z   token: ***
+test (py3.12)	Checkout	2026-12-13T14:59:41.3137556Z   ssh-strict: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3138237Z   ssh-user: git
+test (py3.12)	Checkout	2026-12-13T14:59:41.3138885Z   persist-credentials: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3139592Z   clean: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3140271Z   sparse-checkout-cone-mode: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3141095Z   fetch-depth: 1
+test (py3.12)	Checkout	2026-12-13T14:59:41.3141791Z   fetch-tags: false
+test (py3.12)	Checkout	2026-12-13T14:59:41.3142438Z   show-progress: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3143093Z   lfs: false
+test (py3.12)	Checkout	2026-12-13T14:59:41.3143721Z   submodules: false
+test (py3.12)	Checkout	2026-12-13T14:59:41.3144397Z   set-safe-directory: true
+test (py3.12)	Checkout	2026-12-13T14:59:41.3145222Z   allow-unsafe-pr-checkout: false
+test (py3.12)	Checkout	2026-12-13T14:59:41.3146361Z env:
+test (py3.12)	Checkout	2026-12-13T14:59:41.3146958Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Checkout	2026-12-13T14:59:41.3147842Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Checkout	2026-12-13T14:59:41.3148616Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:41.5836163Z Syncing repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:41.5840539Z ##[group]Getting Git version info
+test (py3.12)	Checkout	2026-12-13T14:59:41.5843191Z Working directory is '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.12)	Checkout	2026-12-13T14:59:41.5846684Z [command]/usr/bin/git version
+test (py3.12)	Checkout	2026-12-13T14:59:41.5848127Z git version 2.56.1
+test (py3.12)	Checkout	2026-12-13T14:59:41.5856692Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:41.5871394Z Temporarily overriding HOME='/home/runner/work/_temp/423f9822-fa50-4aa0-a22f-dfc134807496' before making global git config changes
+test (py3.12)	Checkout	2026-12-13T14:59:41.5875620Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.12)	Checkout	2026-12-13T14:59:41.5879995Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:41.5937953Z Deleting the contents of '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.12)	Checkout	2026-12-13T14:59:41.5948777Z ##[group]Initializing the repository
+test (py3.12)	Checkout	2026-12-13T14:59:41.5959478Z [command]/usr/bin/git init /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:41.6054817Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.12)	Checkout	2026-12-13T14:59:41.6059658Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.12)	Checkout	2026-12-13T14:59:41.6063159Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.12)	Checkout	2026-12-13T14:59:41.6066031Z hint: call:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6067106Z hint:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6072820Z hint: 	git config --global init.defaultBranch <name>
+test (py3.12)	Checkout	2026-12-13T14:59:41.6074701Z hint:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6076285Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.12)	Checkout	2026-12-13T14:59:41.6079451Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6081634Z hint:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6082688Z hint: 	git branch -m <name>
+test (py3.12)	Checkout	2026-12-13T14:59:41.6083922Z hint:
+test (py3.12)	Checkout	2026-12-13T14:59:41.6085588Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.12)	Checkout	2026-12-13T14:59:41.6089929Z Initialized empty Git repository in /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/.git/
+test (py3.12)	Checkout	2026-12-13T14:59:41.6093521Z [command]/usr/bin/git remote add origin https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:41.6145041Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:41.6146701Z ##[group]Disabling automatic garbage collection
+test (py3.12)	Checkout	2026-12-13T14:59:41.6149208Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.12)	Checkout	2026-12-13T14:59:41.6192226Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:41.6194288Z ##[group]Setting up auth
+test (py3.12)	Checkout	2026-12-13T14:59:41.6196409Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.12)	Checkout	2026-12-13T14:59:41.6231546Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.12)	Checkout	2026-12-13T14:59:41.6676367Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.12)	Checkout	2026-12-13T14:59:41.6712634Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.12)	Checkout	2026-12-13T14:59:41.6976858Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.12)	Checkout	2026-12-13T14:59:41.7007792Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.12)	Checkout	2026-12-13T14:59:41.7236172Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.12)	Checkout	2026-12-13T14:59:41.7270002Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:41.7271147Z ##[group]Fetching the repository
+test (py3.12)	Checkout	2026-12-13T14:59:41.7279901Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1409363fc3b0fdf05106ca1d323e41513db36aca:refs/remotes/origin/main
+test (py3.12)	Checkout	2026-12-13T14:59:42.1194491Z From https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.12)	Checkout	2026-12-13T14:59:42.1197218Z  * [new ref]         1409363fc3b0fdf05106ca1d323e41513db36aca -> origin/main
+test (py3.12)	Checkout	2026-12-13T14:59:42.1203151Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:42.1205541Z ##[group]Determining the checkout info
+test (py3.12)	Checkout	2026-12-13T14:59:42.1208393Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:42.1209399Z [command]/usr/bin/git sparse-checkout disable
+test (py3.12)	Checkout	2026-12-13T14:59:42.1264545Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.12)	Checkout	2026-12-13T14:59:42.1297052Z ##[group]Checking out the ref
+test (py3.12)	Checkout	2026-12-13T14:59:42.1302236Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.12)	Checkout	2026-12-13T14:59:42.1370430Z Switched to a new branch 'main'
+test (py3.12)	Checkout	2026-12-13T14:59:42.1375102Z branch 'main' set up to track 'origin/main'.
+test (py3.12)	Checkout	2026-12-13T14:59:42.1381009Z ##[endgroup]
+test (py3.12)	Checkout	2026-12-13T14:59:42.1422254Z [command]/usr/bin/git log -1 --format=%H
+test (py3.12)	Checkout	2026-12-13T14:59:42.1445270Z 1409363fc3b0fdf05106ca1d323e41513db36aca
+test (py3.12)	Prepare toolchain	﻿2026-12-13T14:59:42.1802305Z Prepare all required actions
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.1804479Z Getting action download info
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.3808782Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4564847Z ##[group]Run ./.github/actions/setup-app
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4566001Z with:
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4566861Z   python-version: 3.12
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4568212Z env:
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4569042Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4570031Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4571029Z ##[endgroup]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4671610Z ##[start-action display=Install Python 3.12;id=prepare.__actions_setup-python]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4821122Z ##[group]Run actions/setup-python@v5
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4822247Z with:
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4823072Z   python-version: 3.12
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4824001Z   check-latest: false
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4832363Z   token: ***
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4833254Z   update-environment: true
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4834264Z   allow-prereleases: false
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4835327Z   freethreaded: false
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4836207Z env:
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4837009Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4838029Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.4839007Z ##[endgroup]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6268450Z ##[group]Installed versions
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6427284Z (node:2423) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6431860Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6434631Z Successfully set up CPython (3.12.16)
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6437920Z ##[endgroup]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6541132Z ##[end-action id=prepare.__actions_setup-python;outcome=success;conclusion=success;duration_ms=186]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6550117Z ##[start-action display=Resolve application version;id=prepare.resolve]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6628566Z ##[group]Run set -euo pipefail
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6630623Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6632508Z ^[[36;1mecho "::group::Toolchain"^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6634294Z ^[[36;1mpython -V^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6635839Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6638124Z ^[[36;1mversion="$(python -c 'import app; print(app.__version__)')"^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6640612Z ^[[36;1mecho "version=${version}" >> "$GITHUB_OUTPUT"^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6642691Z ^[[36;1mecho "application version: ${version}"^[[0m
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6691440Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6692717Z env:
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6693487Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6694381Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6695662Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6697170Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6698911Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6700284Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6701731Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6703143Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6704341Z ##[endgroup]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6798248Z ##[group]Toolchain
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6900207Z Python 3.12.16
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.6902600Z ##[endgroup]
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.7166028Z application version: 1.0.0
+test (py3.12)	Prepare toolchain	2026-12-13T14:59:42.7199753Z ##[end-action id=prepare.resolve;outcome=success;conclusion=success;duration_ms=64]
+test (py3.12)	Download build artefact	﻿2026-12-13T14:59:42.7348622Z ##[group]Run actions/download-artifact@v4
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7349684Z with:
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7350411Z   name: app-bundle
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7351189Z   path: dist
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7351945Z   merge-multiple: false
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7352913Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7354015Z   run-id: 49124800726
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7354785Z env:
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7355491Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7356333Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7357735Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7359193Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7360657Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7361986Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7363318Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7364674Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.7365876Z ##[endgroup]
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.8956025Z Downloading single artifact
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.9188381Z (node:2434) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.12)	Download build artefact	2026-12-13T14:59:42.9190673Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.1770160Z Preparing to download the following artifacts:
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.1773028Z - app-bundle (ID: 16680431862, Size: 6912, Expected Digest: sha256:8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0)
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.4095855Z Redirecting to blob download url: https://productionresultssa3.blob.core.windows.net/actions-results/31af5b3a-5d76-8741-9dce-aaedc2f4f938/workflow-job-run-c7fbceed-ad1f-5a3a-866e-f32e1ac970b6/artifacts/8181606d61dd1c519af2f6759e959073b70e32468c04a3ae5ca727f7db79dda0.zip
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.4106325Z Starting download of artifact to: /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/dist
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.6356195Z (node:2434) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.6421073Z SHA256 digest of downloaded artifact is 8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.6424127Z Artifact download completed successfully.
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.6425657Z Total of 1 artifact(s) downloaded
+test (py3.12)	Download build artefact	2026-12-13T14:59:43.6426940Z Download artifact has finished successfully
+test (py3.12)	Run tests against the packaged artefact	﻿2026-12-13T14:59:43.6553167Z ##[group]Run set -euo pipefail
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6554122Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6554974Z ^[[36;1mmkdir -p unpacked^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6555901Z ^[[36;1mpython -m zipfile -e dist/app.zip unpacked^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6557093Z ^[[36;1mecho "::group::unittest (app imported from the artefact)"^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6558787Z ^[[36;1mPYTHONPATH="${PWD}/unpacked:${PWD}" python -m unittest discover -s tests -t . -v^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6560085Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6586044Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6586863Z env:
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6587663Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6588469Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6589472Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6590761Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6592063Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6593237Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6594459Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6595670Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.6596679Z ##[endgroup]
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.7519145Z ##[group]unittest (app imported from the artefact)
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:43.9644335Z test_missing_file_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_missing_file_exits_2_and_reports_on_stderr) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.0092908Z test_out_of_range_top_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_out_of_range_top_exits_2_and_reports_on_stderr) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.0539848Z test_rejected_input_leaves_the_working_directory_untouched (tests.test_cli.CliRejectionTest.test_rejected_input_leaves_the_working_directory_untouched) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.1014793Z test_empty_input_renders_a_dash_for_top (tests.test_cli.CliSuccessTest.test_empty_input_renders_a_dash_for_top) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.1470820Z test_json_output_is_machine_readable (tests.test_cli.CliSuccessTest.test_json_output_is_machine_readable) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.1922384Z test_prints_human_readable_report (tests.test_cli.CliSuccessTest.test_prints_human_readable_report) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2385982Z test_reads_standard_input (tests.test_cli.CliSuccessTest.test_reads_standard_input) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2388723Z test_as_dict_is_stable_and_json_ready (tests.test_textstats.AnalyzeTest.test_as_dict_is_stable_and_json_ready) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2391530Z test_counts_lines_words_characters (tests.test_textstats.AnalyzeTest.test_counts_lines_words_characters) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2394198Z test_empty_text_returns_zeroes (tests.test_textstats.AnalyzeTest.test_empty_text_returns_zeroes) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2396810Z test_frequency_ties_break_alphabetically (tests.test_textstats.AnalyzeTest.test_frequency_ties_break_alphabetically) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2399758Z test_lowercases_and_ignores_punctuation (tests.test_textstats.AnalyzeTest.test_lowercases_and_ignores_punctuation) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2402191Z test_top_limits_the_ranking (tests.test_textstats.AnalyzeTest.test_top_limits_the_ranking) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2404591Z test_top_out_of_range_is_rejected (tests.test_textstats.AnalyzeTest.test_top_out_of_range_is_rejected) ... ok
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2405834Z 
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2406787Z ----------------------------------------------------------------------
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2408227Z Ran 14 tests in 0.320s
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2408688Z 
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2408983Z OK
+test (py3.12)	Run tests against the packaged artefact	2026-12-13T14:59:44.2490506Z ##[endgroup]
+test (py3.12)	Publish test summary	﻿2026-12-13T14:59:44.2560464Z ##[group]Run set -euo pipefail
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2561440Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2562264Z ^[[36;1m{^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2563010Z ^[[36;1m  echo "### Test (Python 3.12)"^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2563923Z ^[[36;1m  echo ""^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2564767Z ^[[36;1m  echo "- application version: \`1.0.0\`"^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2565910Z ^[[36;1m  echo "- suite: \`unittest discover -s tests -t .\`"^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2567162Z ^[[36;1m  echo "- imported code: build artefact (\`dist/app.zip\`)"^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2568606Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2594391Z shell: /usr/bin/bash -e {0}
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2595248Z env:
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2595940Z   PYTHONUNBUFFERED: 1
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2596750Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2598155Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2599449Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2600827Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2602077Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2603274Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2604539Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (py3.12)	Publish test summary	2026-12-13T14:59:44.2605553Z ##[endgroup]
+test (py3.12)	Post Prepare toolchain	﻿2026-12-13T14:59:44.2832550Z Post job cleanup.
+test (py3.12)	Post Prepare toolchain	2026-12-13T14:59:44.2842746Z ##[start-action display=Install Python 3.12;id=__bf4da377-abd5-4353-bb6d-26a49b57ec32.__actions_setup-python]
+test (py3.12)	Post Prepare toolchain	2026-12-13T14:59:44.3037932Z Post job cleanup.
+test (py3.12)	Post Prepare toolchain	2026-12-13T14:59:44.4252601Z (node:2461) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.12)	Post Prepare toolchain	2026-12-13T14:59:44.4254541Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.12)	Post Prepare toolchain	2026-12-13T14:59:44.4347444Z ##[end-action id=__bf4da377-abd5-4353-bb6d-26a49b57ec32.__actions_setup-python;outcome=success;conclusion=success;duration_ms=150]
+test (py3.12)	Post Checkout	﻿2026-12-13T14:59:44.4592124Z Post job cleanup.
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5512085Z [command]/usr/bin/git version
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5557626Z git version 2.56.1
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5603430Z Temporarily overriding HOME='/home/runner/work/_temp/92c5d899-4bfe-4f49-a869-a2217862fd5e' before making global git config changes
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5608073Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5613227Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5660004Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5700484Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5982037Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.5998311Z http.https://github.com/.extraheader
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.6030279Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.6070419Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.6539783Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.12)	Post Checkout	2026-12-13T14:59:44.6586236Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.12)	Complete job	﻿2026-12-13T14:59:44.6999765Z Cleaning up orphan processes
+test (py3.12)	Complete job	2026-12-13T14:59:44.7415182Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (py3.11)	Set up job	﻿2026-12-13T14:59:39.0547994Z Current runner version: '2.338.2'
+test (py3.11)	Set up job	2026-12-13T14:59:39.0571690Z ##[group]Runner Image Provisioner
+test (py3.11)	Set up job	2026-12-13T14:59:39.0572803Z Hosted Compute Agent
+test (py3.11)	Set up job	2026-12-13T14:59:39.0573360Z Version: 20261111.635
+test (py3.11)	Set up job	2026-12-13T14:59:39.0574013Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (py3.11)	Set up job	2026-12-13T14:59:39.0574766Z Build Date: 2026-11-11T01:49:01Z
+test (py3.11)	Set up job	2026-12-13T14:59:39.0575431Z Worker ID: {b321fa33-d727-43ad-94c4-3734a3c1d13b}
+test (py3.11)	Set up job	2026-12-13T14:59:39.0576118Z Region: northcentralus
+test (py3.11)	Set up job	2026-12-13T14:59:39.0576639Z Cloud: Azure
+test (py3.11)	Set up job	2026-12-13T14:59:39.0577147Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-13T14:59:39.0578417Z ##[group]Operating System
+test (py3.11)	Set up job	2026-12-13T14:59:39.0578999Z Ubuntu
+test (py3.11)	Set up job	2026-12-13T14:59:39.0579448Z 26.04.1
+test (py3.11)	Set up job	2026-12-13T14:59:39.0579989Z LTS
+test (py3.11)	Set up job	2026-12-13T14:59:39.0580527Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-13T14:59:39.0581090Z ##[group]Runner Image
+test (py3.11)	Set up job	2026-12-13T14:59:39.0581597Z Image: ubuntu-26.04
+test (py3.11)	Set up job	2026-12-13T14:59:39.0582065Z Version: 20261129.15.1
+test (py3.11)	Set up job	2026-12-13T14:59:39.0583270Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+test (py3.11)	Set up job	2026-12-13T14:59:39.0585307Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+test (py3.11)	Set up job	2026-12-13T14:59:39.0586201Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-13T14:59:39.0587279Z ##[group]GITHUB_TOKEN Permissions
+test (py3.11)	Set up job	2026-12-13T14:59:39.0589371Z Contents: read
+test (py3.11)	Set up job	2026-12-13T14:59:39.0589878Z Metadata: read
+test (py3.11)	Set up job	2026-12-13T14:59:39.0590456Z ##[endgroup]
+test (py3.11)	Set up job	2026-12-13T14:59:39.0592372Z Secret source: Actions
+test (py3.11)	Set up job	2026-12-13T14:59:39.0593574Z Cache mode: write
+test (py3.11)	Set up job	2026-12-13T14:59:39.0594452Z Prepare workflow directory
+test (py3.11)	Set up job	2026-12-13T14:59:39.0880000Z Prepare all required actions
+test (py3.11)	Set up job	2026-12-13T14:59:39.0945570Z Getting action download info
+test (py3.11)	Set up job	2026-12-13T14:59:39.3812766Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (py3.11)	Set up job	2026-12-13T14:59:39.4471197Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+test (py3.11)	Set up job	2026-12-13T14:59:39.7672136Z Complete job name: test (py3.11)
+test (py3.11)	Checkout	﻿2026-12-13T14:59:39.8281340Z ##[group]Run actions/checkout@v4
+test (py3.11)	Checkout	2026-12-13T14:59:39.8281913Z with:
+test (py3.11)	Checkout	2026-12-13T14:59:39.8282256Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:39.8285169Z   token: ***
+test (py3.11)	Checkout	2026-12-13T14:59:39.8285448Z   ssh-strict: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8285729Z   ssh-user: git
+test (py3.11)	Checkout	2026-12-13T14:59:39.8286029Z   persist-credentials: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8286351Z   clean: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8286657Z   sparse-checkout-cone-mode: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8287009Z   fetch-depth: 1
+test (py3.11)	Checkout	2026-12-13T14:59:39.8287292Z   fetch-tags: false
+test (py3.11)	Checkout	2026-12-13T14:59:39.8287574Z   show-progress: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8287861Z   lfs: false
+test (py3.11)	Checkout	2026-12-13T14:59:39.8288112Z   submodules: false
+test (py3.11)	Checkout	2026-12-13T14:59:39.8288407Z   set-safe-directory: true
+test (py3.11)	Checkout	2026-12-13T14:59:39.8288735Z   allow-unsafe-pr-checkout: false
+test (py3.11)	Checkout	2026-12-13T14:59:39.8289167Z env:
+test (py3.11)	Checkout	2026-12-13T14:59:39.8289418Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Checkout	2026-12-13T14:59:39.8289697Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Checkout	2026-12-13T14:59:39.8289997Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.0233903Z Syncing repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:40.0235600Z ##[group]Getting Git version info
+test (py3.11)	Checkout	2026-12-13T14:59:40.0236375Z Working directory is '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.11)	Checkout	2026-12-13T14:59:40.0237610Z [command]/usr/bin/git version
+test (py3.11)	Checkout	2026-12-13T14:59:40.0238046Z git version 2.56.1
+test (py3.11)	Checkout	2026-12-13T14:59:40.0250836Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.0262251Z Temporarily overriding HOME='/home/runner/work/_temp/36c61880-96d9-47c0-8db3-860b516064ba' before making global git config changes
+test (py3.11)	Checkout	2026-12-13T14:59:40.0263714Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.11)	Checkout	2026-12-13T14:59:40.0266388Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:40.0359860Z Deleting the contents of '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+test (py3.11)	Checkout	2026-12-13T14:59:40.0361497Z ##[group]Initializing the repository
+test (py3.11)	Checkout	2026-12-13T14:59:40.0363223Z [command]/usr/bin/git init /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:40.0475557Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (py3.11)	Checkout	2026-12-13T14:59:40.0476769Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (py3.11)	Checkout	2026-12-13T14:59:40.0477343Z hint: to use in all of your new repositories, which will suppress this warning,
+test (py3.11)	Checkout	2026-12-13T14:59:40.0477806Z hint: call:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0478086Z hint:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0478427Z hint: 	git config --global init.defaultBranch <name>
+test (py3.11)	Checkout	2026-12-13T14:59:40.0478799Z hint:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0479138Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (py3.11)	Checkout	2026-12-13T14:59:40.0479740Z hint: 'development'. The just-created branch can be renamed via this command:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0480180Z hint:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0480457Z hint: 	git branch -m <name>
+test (py3.11)	Checkout	2026-12-13T14:59:40.0480753Z hint:
+test (py3.11)	Checkout	2026-12-13T14:59:40.0481121Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (py3.11)	Checkout	2026-12-13T14:59:40.0490464Z Initialized empty Git repository in /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/.git/
+test (py3.11)	Checkout	2026-12-13T14:59:40.0503201Z [command]/usr/bin/git remote add origin https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:40.0577547Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.0578231Z ##[group]Disabling automatic garbage collection
+test (py3.11)	Checkout	2026-12-13T14:59:40.0582103Z [command]/usr/bin/git config --local gc.auto 0
+test (py3.11)	Checkout	2026-12-13T14:59:40.0636904Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.0637723Z ##[group]Setting up auth
+test (py3.11)	Checkout	2026-12-13T14:59:40.0638466Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.11)	Checkout	2026-12-13T14:59:40.0679594Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.11)	Checkout	2026-12-13T14:59:40.1191496Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.11)	Checkout	2026-12-13T14:59:40.1227771Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.11)	Checkout	2026-12-13T14:59:40.1488353Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.11)	Checkout	2026-12-13T14:59:40.1524408Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.11)	Checkout	2026-12-13T14:59:40.1769698Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (py3.11)	Checkout	2026-12-13T14:59:40.1812230Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.1813186Z ##[group]Fetching the repository
+test (py3.11)	Checkout	2026-12-13T14:59:40.1820322Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1409363fc3b0fdf05106ca1d323e41513db36aca:refs/remotes/origin/main
+test (py3.11)	Checkout	2026-12-13T14:59:40.3939677Z From https://github.com/C-Agudo/pipeline-cicd-github-actions
+test (py3.11)	Checkout	2026-12-13T14:59:40.3941092Z  * [new ref]         1409363fc3b0fdf05106ca1d323e41513db36aca -> origin/main
+test (py3.11)	Checkout	2026-12-13T14:59:40.3943511Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.3944336Z ##[group]Determining the checkout info
+test (py3.11)	Checkout	2026-12-13T14:59:40.3950539Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.3952134Z [command]/usr/bin/git sparse-checkout disable
+test (py3.11)	Checkout	2026-12-13T14:59:40.4003592Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (py3.11)	Checkout	2026-12-13T14:59:40.4041352Z ##[group]Checking out the ref
+test (py3.11)	Checkout	2026-12-13T14:59:40.4045144Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (py3.11)	Checkout	2026-12-13T14:59:40.4157915Z Switched to a new branch 'main'
+test (py3.11)	Checkout	2026-12-13T14:59:40.4160272Z branch 'main' set up to track 'origin/main'.
+test (py3.11)	Checkout	2026-12-13T14:59:40.4166812Z ##[endgroup]
+test (py3.11)	Checkout	2026-12-13T14:59:40.4210924Z [command]/usr/bin/git log -1 --format=%H
+test (py3.11)	Checkout	2026-12-13T14:59:40.4237395Z 1409363fc3b0fdf05106ca1d323e41513db36aca
+test (py3.11)	Prepare toolchain	﻿2026-12-13T14:59:40.4479801Z Prepare all required actions
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.4480501Z Getting action download info
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.6034199Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.6998623Z ##[group]Run ./.github/actions/setup-app
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.6999506Z with:
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7000121Z   python-version: 3.11
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7000785Z env:
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7001380Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7002084Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7002903Z ##[endgroup]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7154422Z ##[start-action display=Install Python 3.11;id=prepare.__actions_setup-python]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7270748Z ##[group]Run actions/setup-python@v5
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7271544Z with:
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7272077Z   python-version: 3.11
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7272759Z   check-latest: false
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7277961Z   token: ***
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7278535Z   update-environment: true
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7279220Z   allow-prereleases: false
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7279949Z   freethreaded: false
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7280528Z env:
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7281057Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7281677Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.7282326Z ##[endgroup]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8322772Z ##[group]Installed versions
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8422763Z (node:2186) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8425620Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8434704Z Successfully set up CPython (3.11.18)
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8443966Z ##[endgroup]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8577217Z ##[end-action id=prepare.__actions_setup-python;outcome=success;conclusion=success;duration_ms=142]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8584799Z ##[start-action display=Resolve application version;id=prepare.resolve]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8646373Z ##[group]Run set -euo pipefail
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8647649Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8648784Z ^[[36;1mecho "::group::Toolchain"^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8649891Z ^[[36;1mpython -V^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8650848Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8652225Z ^[[36;1mversion="$(python -c 'import app; print(app.__version__)')"^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8654082Z ^[[36;1mecho "version=${version}" >> "$GITHUB_OUTPUT"^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8655550Z ^[[36;1mecho "application version: ${version}"^[[0m
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8722433Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8723594Z env:
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8724132Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8724747Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8725547Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8726614Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8727699Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8728671Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8729699Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8730686Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8731518Z ##[endgroup]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8825468Z ##[group]Toolchain
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8904591Z Python 3.11.18
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.8907806Z ##[endgroup]
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.9100490Z application version: 1.0.0
+test (py3.11)	Prepare toolchain	2026-12-13T14:59:40.9132089Z ##[end-action id=prepare.resolve;outcome=success;conclusion=success;duration_ms=54]
+test (py3.11)	Download build artefact	﻿2026-12-13T14:59:40.9240469Z ##[group]Run actions/download-artifact@v4
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9241260Z with:
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9241753Z   name: app-bundle
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9242280Z   path: dist
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9242889Z   merge-multiple: false
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9243561Z   repository: C-Agudo/pipeline-cicd-github-actions
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9244288Z   run-id: 49124800726
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9244815Z env:
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9245338Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9245989Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9246904Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9247921Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9248965Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9249900Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9250819Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9251750Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Download build artefact	2026-12-13T14:59:40.9252698Z ##[endgroup]
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.0360336Z Downloading single artifact
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.0498693Z (node:2200) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.0500936Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.2072846Z Preparing to download the following artifacts:
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.2074131Z - app-bundle (ID: 16680431862, Size: 6912, Expected Digest: sha256:8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0)
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.3765295Z Redirecting to blob download url: https://productionresultssa3.blob.core.windows.net/actions-results/31af5b3a-5d76-8741-9dce-aaedc2f4f938/workflow-job-run-c7fbceed-ad1f-5a3a-866e-f32e1ac970b6/artifacts/8181606d61dd1c519af2f6759e959073b70e32468c04a3ae5ca727f7db79dda0.zip
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.3766382Z Starting download of artifact to: /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/dist
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.5111765Z (node:2200) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.5137056Z SHA256 digest of downloaded artifact is 8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.5138298Z Artifact download completed successfully.
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.5139116Z Total of 1 artifact(s) downloaded
+test (py3.11)	Download build artefact	2026-12-13T14:59:41.5141837Z Download artifact has finished successfully
+test (py3.11)	Run tests against the packaged artefact	﻿2026-12-13T14:59:41.5483111Z ##[group]Run set -euo pipefail
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5483552Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5483832Z ^[[36;1mmkdir -p unpacked^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5484152Z ^[[36;1mpython -m zipfile -e dist/app.zip unpacked^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5484563Z ^[[36;1mecho "::group::unittest (app imported from the artefact)"^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5485118Z ^[[36;1mPYTHONPATH="${PWD}/unpacked:${PWD}" python -m unittest discover -s tests -t . -v^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5485576Z ^[[36;1mecho "::endgroup::"^[[0m
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5520954Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5521183Z env:
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5521358Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5521544Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5521774Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5522072Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5522386Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5522817Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5523156Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5523443Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.5523685Z ##[endgroup]
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.6318323Z ##[group]unittest (app imported from the artefact)
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.8733654Z test_missing_file_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_missing_file_exits_2_and_reports_on_stderr) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.9076413Z test_out_of_range_top_exits_2_and_reports_on_stderr (tests.test_cli.CliRejectionTest.test_out_of_range_top_exits_2_and_reports_on_stderr) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.9403049Z test_rejected_input_leaves_the_working_directory_untouched (tests.test_cli.CliRejectionTest.test_rejected_input_leaves_the_working_directory_untouched) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:41.9722989Z test_empty_input_renders_a_dash_for_top (tests.test_cli.CliSuccessTest.test_empty_input_renders_a_dash_for_top) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0052290Z test_json_output_is_machine_readable (tests.test_cli.CliSuccessTest.test_json_output_is_machine_readable) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0379475Z test_prints_human_readable_report (tests.test_cli.CliSuccessTest.test_prints_human_readable_report) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0709658Z test_reads_standard_input (tests.test_cli.CliSuccessTest.test_reads_standard_input) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0710786Z test_as_dict_is_stable_and_json_ready (tests.test_textstats.AnalyzeTest.test_as_dict_is_stable_and_json_ready) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0711633Z test_counts_lines_words_characters (tests.test_textstats.AnalyzeTest.test_counts_lines_words_characters) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0712409Z test_empty_text_returns_zeroes (tests.test_textstats.AnalyzeTest.test_empty_text_returns_zeroes) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0713679Z test_frequency_ties_break_alphabetically (tests.test_textstats.AnalyzeTest.test_frequency_ties_break_alphabetically) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0714923Z test_lowercases_and_ignores_punctuation (tests.test_textstats.AnalyzeTest.test_lowercases_and_ignores_punctuation) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0715902Z test_top_limits_the_ranking (tests.test_textstats.AnalyzeTest.test_top_limits_the_ranking) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0716700Z test_top_out_of_range_is_rejected (tests.test_textstats.AnalyzeTest.test_top_out_of_range_is_rejected) ... ok
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0717142Z 
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0717419Z ----------------------------------------------------------------------
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0717794Z Ran 14 tests in 0.230s
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0717972Z 
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0718108Z OK
+test (py3.11)	Run tests against the packaged artefact	2026-12-13T14:59:42.0856862Z ##[endgroup]
+test (py3.11)	Publish test summary	﻿2026-12-13T14:59:42.0982027Z ##[group]Run set -euo pipefail
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0982334Z ^[[36;1mset -euo pipefail^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0982735Z ^[[36;1m{^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0982917Z ^[[36;1m  echo "### Test (Python 3.11)"^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0983142Z ^[[36;1m  echo ""^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0983364Z ^[[36;1m  echo "- application version: \`1.0.0\`"^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0983648Z ^[[36;1m  echo "- suite: \`unittest discover -s tests -t .\`"^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0983951Z ^[[36;1m  echo "- imported code: build artefact (\`dist/app.zip\`)"^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.0984219Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1015278Z shell: /usr/bin/bash -e {0}
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1015497Z env:
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1015666Z   PYTHONUNBUFFERED: 1
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1015844Z   PYTHONDONTWRITEBYTECODE: 1
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1016069Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1016358Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1016648Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1016954Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1017219Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1017507Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (py3.11)	Publish test summary	2026-12-13T14:59:42.1017734Z ##[endgroup]
+test (py3.11)	Post Prepare toolchain	﻿2026-12-13T14:59:42.2677980Z Post job cleanup.
+test (py3.11)	Post Prepare toolchain	2026-12-13T14:59:42.2684015Z ##[start-action display=Install Python 3.11;id=__c90d6b74-ffe1-433f-9437-a6ca58d2e3f7.__actions_setup-python]
+test (py3.11)	Post Prepare toolchain	2026-12-13T14:59:42.2793485Z Post job cleanup.
+test (py3.11)	Post Prepare toolchain	2026-12-13T14:59:42.3717739Z (node:2225) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (py3.11)	Post Prepare toolchain	2026-12-13T14:59:42.3718679Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (py3.11)	Post Prepare toolchain	2026-12-13T14:59:42.3840883Z ##[end-action id=__c90d6b74-ffe1-433f-9437-a6ca58d2e3f7.__actions_setup-python;outcome=success;conclusion=success;duration_ms=115]
+test (py3.11)	Post Checkout	﻿2026-12-13T14:59:42.3948789Z Post job cleanup.
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4576719Z [command]/usr/bin/git version
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4615249Z git version 2.56.1
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4643325Z Temporarily overriding HOME='/home/runner/work/_temp/a2519265-e50e-4634-bab4-78810f4ed2a5' before making global git config changes
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4644670Z Adding repository directory to the temporary git global config as a safe directory
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4647677Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4688253Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.4724287Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5060940Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5063954Z http.https://github.com/.extraheader
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5068986Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5134054Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5489213Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (py3.11)	Post Checkout	2026-12-13T14:59:42.5526973Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (py3.11)	Complete job	﻿2026-12-13T14:59:42.5931664Z Cleaning up orphan processes
+test (py3.11)	Complete job	2026-12-13T14:59:42.6238689Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+deploy	Set up job	﻿2026-12-13T14:59:50.0136791Z Current runner version: '2.338.2'
+deploy	Set up job	2026-12-13T14:59:50.0166524Z ##[group]Runner Image Provisioner
+deploy	Set up job	2026-12-13T14:59:50.0167754Z Hosted Compute Agent
+deploy	Set up job	2026-12-13T14:59:50.0168535Z Version: 20261111.635
+deploy	Set up job	2026-12-13T14:59:50.0169387Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+deploy	Set up job	2026-12-13T14:59:50.0170462Z Build Date: 2026-11-11T01:49:01Z
+deploy	Set up job	2026-12-13T14:59:50.0171374Z Worker ID: {47148a41-ffcd-4369-af57-6fa2b6bf29e4}
+deploy	Set up job	2026-12-13T14:59:50.0172311Z Region: eastus2
+deploy	Set up job	2026-12-13T14:59:50.0173031Z Cloud: Azure
+deploy	Set up job	2026-12-13T14:59:50.0173728Z ##[endgroup]
+deploy	Set up job	2026-12-13T14:59:50.0176093Z ##[group]Operating System
+deploy	Set up job	2026-12-13T14:59:50.0176956Z Ubuntu
+deploy	Set up job	2026-12-13T14:59:50.0177602Z 26.04.1
+deploy	Set up job	2026-12-13T14:59:50.0178320Z LTS
+deploy	Set up job	2026-12-13T14:59:50.0178970Z ##[endgroup]
+deploy	Set up job	2026-12-13T14:59:50.0179698Z ##[group]Runner Image
+deploy	Set up job	2026-12-13T14:59:50.0180558Z Image: ubuntu-26.04
+deploy	Set up job	2026-12-13T14:59:50.0181246Z Version: 20261129.15.1
+deploy	Set up job	2026-12-13T14:59:50.0183136Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+deploy	Set up job	2026-12-13T14:59:50.0185712Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+deploy	Set up job	2026-12-13T14:59:50.0186954Z ##[endgroup]
+deploy	Set up job	2026-12-13T14:59:50.0188335Z ##[group]GITHUB_TOKEN Permissions
+deploy	Set up job	2026-12-13T14:59:50.0191209Z Contents: write
+deploy	Set up job	2026-12-13T14:59:50.0191969Z Metadata: read
+deploy	Set up job	2026-12-13T14:59:50.0192811Z ##[endgroup]
+deploy	Set up job	2026-12-13T14:59:50.0195752Z Secret source: Actions
+deploy	Set up job	2026-12-13T14:59:50.0197065Z Cache mode: write
+deploy	Set up job	2026-12-13T14:59:50.0198223Z Prepare workflow directory
+deploy	Set up job	2026-12-13T14:59:50.0702987Z Prepare all required actions
+deploy	Set up job	2026-12-13T14:59:50.0795898Z Getting action download info
+deploy	Set up job	2026-12-13T14:59:50.3438452Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+deploy	Set up job	2026-12-13T14:59:50.4214098Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+deploy	Set up job	2026-12-13T14:59:50.6862238Z Complete job name: deploy
+deploy	Checkout	﻿2026-12-13T14:59:50.7607413Z ##[group]Run actions/checkout@v4
+deploy	Checkout	2026-12-13T14:59:50.7608212Z with:
+deploy	Checkout	2026-12-13T14:59:50.7608833Z   repository: C-Agudo/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:50.7612390Z   token: ***
+deploy	Checkout	2026-12-13T14:59:50.7612895Z   ssh-strict: true
+deploy	Checkout	2026-12-13T14:59:50.7613346Z   ssh-user: git
+deploy	Checkout	2026-12-13T14:59:50.7613786Z   persist-credentials: true
+deploy	Checkout	2026-12-13T14:59:50.7614279Z   clean: true
+deploy	Checkout	2026-12-13T14:59:50.7614889Z   sparse-checkout-cone-mode: true
+deploy	Checkout	2026-12-13T14:59:50.7615429Z   fetch-depth: 1
+deploy	Checkout	2026-12-13T14:59:50.7615894Z   fetch-tags: false
+deploy	Checkout	2026-12-13T14:59:50.7616329Z   show-progress: true
+deploy	Checkout	2026-12-13T14:59:50.7616777Z   lfs: false
+deploy	Checkout	2026-12-13T14:59:50.7617199Z   submodules: false
+deploy	Checkout	2026-12-13T14:59:50.7617660Z   set-safe-directory: true
+deploy	Checkout	2026-12-13T14:59:50.7618196Z   allow-unsafe-pr-checkout: false
+deploy	Checkout	2026-12-13T14:59:50.7618822Z env:
+deploy	Checkout	2026-12-13T14:59:50.7619237Z   PYTHONUNBUFFERED: 1
+deploy	Checkout	2026-12-13T14:59:50.7619715Z   PYTHONDONTWRITEBYTECODE: 1
+deploy	Checkout	2026-12-13T14:59:50.7620210Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.0015812Z Syncing repository: C-Agudo/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:51.0018173Z ##[group]Getting Git version info
+deploy	Checkout	2026-12-13T14:59:51.0019260Z Working directory is '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+deploy	Checkout	2026-12-13T14:59:51.0021077Z [command]/usr/bin/git version
+deploy	Checkout	2026-12-13T14:59:51.0029560Z git version 2.56.1
+deploy	Checkout	2026-12-13T14:59:51.0080008Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.0098300Z Temporarily overriding HOME='/home/runner/work/_temp/46fdc12b-15f8-4e7a-b96a-5e91fd66bbe7' before making global git config changes
+deploy	Checkout	2026-12-13T14:59:51.0101283Z Adding repository directory to the temporary git global config as a safe directory
+deploy	Checkout	2026-12-13T14:59:51.0104480Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:51.0170792Z Deleting the contents of '/home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions'
+deploy	Checkout	2026-12-13T14:59:51.0177141Z ##[group]Initializing the repository
+deploy	Checkout	2026-12-13T14:59:51.0181688Z [command]/usr/bin/git init /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:51.0439103Z hint: Using 'master' as the name for the initial branch. This default branch name
+deploy	Checkout	2026-12-13T14:59:51.0441915Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+deploy	Checkout	2026-12-13T14:59:51.0443814Z hint: to use in all of your new repositories, which will suppress this warning,
+deploy	Checkout	2026-12-13T14:59:51.0444987Z hint: call:
+deploy	Checkout	2026-12-13T14:59:51.0445917Z hint:
+deploy	Checkout	2026-12-13T14:59:51.0446704Z hint: 	git config --global init.defaultBranch <name>
+deploy	Checkout	2026-12-13T14:59:51.0448116Z hint:
+deploy	Checkout	2026-12-13T14:59:51.0449309Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+deploy	Checkout	2026-12-13T14:59:51.0451069Z hint: 'development'. The just-created branch can be renamed via this command:
+deploy	Checkout	2026-12-13T14:59:51.0452550Z hint:
+deploy	Checkout	2026-12-13T14:59:51.0455675Z hint: 	git branch -m <name>
+deploy	Checkout	2026-12-13T14:59:51.0457052Z hint:
+deploy	Checkout	2026-12-13T14:59:51.0458377Z hint: Disable this message with "git config set advice.defaultBranchName false"
+deploy	Checkout	2026-12-13T14:59:51.0460890Z Initialized empty Git repository in /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/.git/
+deploy	Checkout	2026-12-13T14:59:51.0465753Z [command]/usr/bin/git remote add origin https://github.com/C-Agudo/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:51.0541774Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.0543346Z ##[group]Disabling automatic garbage collection
+deploy	Checkout	2026-12-13T14:59:51.0544905Z [command]/usr/bin/git config --local gc.auto 0
+deploy	Checkout	2026-12-13T14:59:51.0595612Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.0597469Z ##[group]Setting up auth
+deploy	Checkout	2026-12-13T14:59:51.0602434Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	Checkout	2026-12-13T14:59:51.0641591Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	Checkout	2026-12-13T14:59:51.1031192Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	Checkout	2026-12-13T14:59:51.1058830Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	Checkout	2026-12-13T14:59:51.1260132Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	Checkout	2026-12-13T14:59:51.1288243Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	Checkout	2026-12-13T14:59:51.1496680Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+deploy	Checkout	2026-12-13T14:59:51.1527179Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.1528278Z ##[group]Fetching the repository
+deploy	Checkout	2026-12-13T14:59:51.1534997Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1409363fc3b0fdf05106ca1d323e41513db36aca:refs/remotes/origin/main
+deploy	Checkout	2026-12-13T14:59:51.3542460Z From https://github.com/C-Agudo/pipeline-cicd-github-actions
+deploy	Checkout	2026-12-13T14:59:51.3544262Z  * [new ref]         1409363fc3b0fdf05106ca1d323e41513db36aca -> origin/main
+deploy	Checkout	2026-12-13T14:59:51.3547729Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.3549167Z ##[group]Determining the checkout info
+deploy	Checkout	2026-12-13T14:59:51.3550698Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.3554250Z [command]/usr/bin/git sparse-checkout disable
+deploy	Checkout	2026-12-13T14:59:51.3599549Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+deploy	Checkout	2026-12-13T14:59:51.3650813Z ##[group]Checking out the ref
+deploy	Checkout	2026-12-13T14:59:51.3654577Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+deploy	Checkout	2026-12-13T14:59:51.3709137Z Switched to a new branch 'main'
+deploy	Checkout	2026-12-13T14:59:51.3715356Z branch 'main' set up to track 'origin/main'.
+deploy	Checkout	2026-12-13T14:59:51.3718721Z ##[endgroup]
+deploy	Checkout	2026-12-13T14:59:51.3754613Z [command]/usr/bin/git log -1 --format=%H
+deploy	Checkout	2026-12-13T14:59:51.3774483Z 1409363fc3b0fdf05106ca1d323e41513db36aca
+deploy	Download build artefact	﻿2026-12-13T14:59:51.4052488Z ##[group]Run actions/download-artifact@v4
+deploy	Download build artefact	2026-12-13T14:59:51.4053348Z with:
+deploy	Download build artefact	2026-12-13T14:59:51.4053842Z   name: app-bundle
+deploy	Download build artefact	2026-12-13T14:59:51.4054382Z   path: dist
+deploy	Download build artefact	2026-12-13T14:59:51.4055136Z   merge-multiple: false
+deploy	Download build artefact	2026-12-13T14:59:51.4055819Z   repository: C-Agudo/pipeline-cicd-github-actions
+deploy	Download build artefact	2026-12-13T14:59:51.4056612Z   run-id: 49124800726
+deploy	Download build artefact	2026-12-13T14:59:51.4057128Z env:
+deploy	Download build artefact	2026-12-13T14:59:51.4057607Z   PYTHONUNBUFFERED: 1
+deploy	Download build artefact	2026-12-13T14:59:51.4058174Z   PYTHONDONTWRITEBYTECODE: 1
+deploy	Download build artefact	2026-12-13T14:59:51.4058737Z ##[endgroup]
+deploy	Download build artefact	2026-12-13T14:59:51.5517695Z Downloading single artifact
+deploy	Download build artefact	2026-12-13T14:59:51.5701783Z (node:2188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Download build artefact	2026-12-13T14:59:51.5703561Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Download build artefact	2026-12-13T14:59:51.6834084Z Preparing to download the following artifacts:
+deploy	Download build artefact	2026-12-13T14:59:51.6837678Z - app-bundle (ID: 16680431862, Size: 6912, Expected Digest: sha256:8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0)
+deploy	Download build artefact	2026-12-13T14:59:51.8366654Z Redirecting to blob download url: https://productionresultssa3.blob.core.windows.net/actions-results/31af5b3a-5d76-8741-9dce-aaedc2f4f938/workflow-job-run-c7fbceed-ad1f-5a3a-866e-f32e1ac970b6/artifacts/8181606d61dd1c519af2f6759e959073b70e32468c04a3ae5ca727f7db79dda0.zip
+deploy	Download build artefact	2026-12-13T14:59:51.8375626Z Starting download of artifact to: /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions/dist
+deploy	Download build artefact	2026-12-13T14:59:51.9174121Z (node:2188) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+deploy	Download build artefact	2026-12-13T14:59:51.9206791Z SHA256 digest of downloaded artifact is 8354ba4c78f28ffefd34ecb4adc617c8376f964c4d2bb2c5f4905560f29780e0
+deploy	Download build artefact	2026-12-13T14:59:51.9210604Z Artifact download completed successfully.
+deploy	Download build artefact	2026-12-13T14:59:51.9212315Z Total of 1 artifact(s) downloaded
+deploy	Download build artefact	2026-12-13T14:59:51.9213635Z Download artifact has finished successfully
+deploy	Publish release with the artefact	﻿2026-12-13T14:59:51.9404362Z ##[group]Run set -euo pipefail
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9406119Z ^[[36;1mset -euo pipefail^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9407647Z ^[[36;1mecho "::group::gh release create ${TAG}"^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9409338Z ^[[36;1mgh release create "${TAG}" dist/app.zip \^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9410837Z ^[[36;1m  --title "${TAG}" \^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9412676Z ^[[36;1m  --notes "Automated deployment of run ${GITHUB_RUN_NUMBER} from ${GITHUB_SHA}."^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9414633Z ^[[36;1mecho "::endgroup::"^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9416337Z ^[[36;1murl="$(gh release view "${TAG}" --json url --jq .url)"^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9418004Z ^[[36;1mecho "url=${url}" >> "$GITHUB_OUTPUT"^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9419497Z ^[[36;1mecho "deployed ${TAG} -> ${url}"^[[0m
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9447280Z shell: /usr/bin/bash -e {0}
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9448534Z env:
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9449496Z   PYTHONUNBUFFERED: 1
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9450681Z   PYTHONDONTWRITEBYTECODE: 1
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9460910Z   GH_TOKEN: ***
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9461973Z   TAG: v1.0.0-1
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9463124Z ##[endgroup]
+deploy	Publish release with the artefact	2026-12-13T14:59:51.9541422Z ##[group]gh release create v1.0.0-1
+deploy	Publish release with the artefact	2026-12-13T14:59:54.4087133Z https://github.com/C-Agudo/pipeline-cicd-github-actions/releases/tag/v1.0.0-1
+deploy	Publish release with the artefact	2026-12-13T14:59:54.4104206Z ##[endgroup]
+deploy	Publish release with the artefact	2026-12-13T14:59:54.6699438Z deployed v1.0.0-1 -> https://github.com/C-Agudo/pipeline-cicd-github-actions/releases/tag/v1.0.0-1
+deploy	Publish deploy summary	﻿2026-12-13T14:59:54.6772438Z ##[group]Run set -euo pipefail
+deploy	Publish deploy summary	2026-12-13T14:59:54.6772932Z ^[[36;1mset -euo pipefail^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6773301Z ^[[36;1m{^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6773718Z ^[[36;1m  echo "### Deploy"^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6774125Z ^[[36;1m  echo ""^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6774571Z ^[[36;1m  echo "- environment: \`production\`"^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6775390Z ^[[36;1m  echo "- release: https://github.com/C-Agudo/pipeline-cicd-github-actions/releases/tag/v1.0.0-1"^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6776100Z ^[[36;1m  echo "- artefact: \`app.zip\` (1.0.0)"^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6776707Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+deploy	Publish deploy summary	2026-12-13T14:59:54.6800327Z shell: /usr/bin/bash -e {0}
+deploy	Publish deploy summary	2026-12-13T14:59:54.6800731Z env:
+deploy	Publish deploy summary	2026-12-13T14:59:54.6801110Z   PYTHONUNBUFFERED: 1
+deploy	Publish deploy summary	2026-12-13T14:59:54.6801543Z   PYTHONDONTWRITEBYTECODE: 1
+deploy	Publish deploy summary	2026-12-13T14:59:54.6801943Z ##[endgroup]
+deploy	Post Checkout	﻿2026-12-13T14:59:54.6993181Z Post job cleanup.
+deploy	Post Checkout	2026-12-13T14:59:54.7788492Z [command]/usr/bin/git version
+deploy	Post Checkout	2026-12-13T14:59:54.7829430Z git version 2.56.1
+deploy	Post Checkout	2026-12-13T14:59:54.7869476Z Temporarily overriding HOME='/home/runner/work/_temp/963d9f81-8c82-4ba7-a93c-632ee0747db0' before making global git config changes
+deploy	Post Checkout	2026-12-13T14:59:54.7870890Z Adding repository directory to the temporary git global config as a safe directory
+deploy	Post Checkout	2026-12-13T14:59:54.7876346Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-cicd-github-actions/pipeline-cicd-github-actions
+deploy	Post Checkout	2026-12-13T14:59:54.7915321Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	Post Checkout	2026-12-13T14:59:54.7946630Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	Post Checkout	2026-12-13T14:59:54.8179224Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	Post Checkout	2026-12-13T14:59:54.8197186Z http.https://github.com/.extraheader
+deploy	Post Checkout	2026-12-13T14:59:54.8206438Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+deploy	Post Checkout	2026-12-13T14:59:54.8243911Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	Post Checkout	2026-12-13T14:59:54.8525971Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	Post Checkout	2026-12-13T14:59:54.8534166Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	Complete job	﻿2026-12-13T14:59:54.8954306Z Evaluate and set environment url
+deploy	Complete job	2026-12-13T14:59:54.8958947Z Evaluated environment url: https://github.com/C-Agudo/pipeline-cicd-github-actions/releases/tag/v1.0.0-1
+deploy	Complete job	2026-12-13T14:59:54.8960131Z Cleaning up orphan processes
+deploy	Complete job	2026-12-13T14:59:54.9255711Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
