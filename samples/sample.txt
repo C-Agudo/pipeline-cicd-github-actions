@@ -1,0 +1,3 @@
+The pipeline validates the application on every push.
+The pipeline builds an artefact and the tests run against that artefact.
+Automation, clarity and reproducibility are the goals of the lab.

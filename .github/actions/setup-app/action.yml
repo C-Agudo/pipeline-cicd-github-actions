@@ -1,0 +1,36 @@
+name: Setup application toolchain
+description: >-
+  Reusable setup step. Installs the requested Python version and exposes the
+  application version resolved from app/__init__.py so every job reports the
+  same value in its logs and summary.
+
+inputs:
+  python-version:
+    description: Python version to install.
+    required: false
+    default: "3.12"
+
+outputs:
+  version:
+    description: Application version read from app/__init__.py.
+    value: ${{ steps.resolve.outputs.version }}
+
+runs:
+  using: composite
+  steps:
+    - name: Install Python ${{ inputs.python-version }}
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - name: Resolve application version
+      id: resolve
+      shell: bash
+      run: |
+        set -euo pipefail
+        echo "::group::Toolchain"
+        python -V
+        echo "::endgroup::"
+        version="$(python -c 'import app; print(app.__version__)')"
+        echo "version=${version}" >> "$GITHUB_OUTPUT"
+        echo "application version: ${version}"

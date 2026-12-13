@@ -1,0 +1,162 @@
+name: CI/CD
+
+# Trigger: every push to the main branch (plus a manual run for demos).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# One run per branch; a newer push cancels the older one.
+concurrency:
+  group: ci-cd-${{ github.ref }}
+  cancel-in-progress: true
+
+# Least privilege by default; only the deploy job escalates.
+permissions:
+  contents: read
+
+env:
+  PYTHONUNBUFFERED: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  build:
+    name: build
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.prepare.outputs.version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare toolchain
+        id: prepare
+        uses: ./.github/actions/setup-app
+
+      - name: Validate sources
+        run: |
+          set -euo pipefail
+          echo "::group::Byte-compile app and tests"
+          python -m compileall -q app tests
+          echo "::endgroup::"
+          echo "sources validated"
+
+      - name: Package application
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          python -m zipfile -c dist/app.zip app
+          sha256sum dist/app.zip | tee dist/app.zip.sha256
+
+      - name: Publish build summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### Build"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| version | \`${{ steps.prepare.outputs.version }}\` |"
+            echo "| artifact | \`app.zip\` |"
+            echo "| sha256 | \`$(cut -d' ' -f1 dist/app.zip.sha256)\` |"
+            echo "| commit | \`${GITHUB_SHA}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-bundle
+          path: dist/app.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  test:
+    name: test (py${{ matrix.python-version }})
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare toolchain
+        id: prepare
+        uses: ./.github/actions/setup-app
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Download build artefact
+        uses: actions/download-artifact@v4
+        with:
+          name: app-bundle
+          path: dist
+
+      - name: Run tests against the packaged artefact
+        run: |
+          set -euo pipefail
+          mkdir -p unpacked
+          python -m zipfile -e dist/app.zip unpacked
+          echo "::group::unittest (app imported from the artefact)"
+          PYTHONPATH="${PWD}/unpacked:${PWD}" python -m unittest discover -s tests -t . -v
+          echo "::endgroup::"
+
+      - name: Publish test summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### Test (Python ${{ matrix.python-version }})"
+            echo ""
+            echo "- application version: \`${{ steps.prepare.outputs.version }}\`"
+            echo "- suite: \`unittest discover -s tests -t .\`"
+            echo "- imported code: build artefact (\`dist/app.zip\`)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    name: deploy
+    needs: [build, test]
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: ${{ steps.release.outputs.url }}
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download build artefact
+        uses: actions/download-artifact@v4
+        with:
+          name: app-bundle
+          path: dist
+
+      - name: Publish release with the artefact
+        id: release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: v${{ needs.build.outputs.version }}-${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          echo "::group::gh release create ${TAG}"
+          gh release create "${TAG}" dist/app.zip \
+            --title "${TAG}" \
+            --notes "Automated deployment of run ${GITHUB_RUN_NUMBER} from ${GITHUB_SHA}."
+          echo "::endgroup::"
+          url="$(gh release view "${TAG}" --json url --jq .url)"
+          echo "url=${url}" >> "$GITHUB_OUTPUT"
+          echo "deployed ${TAG} -> ${url}"
+
+      - name: Publish deploy summary
+        run: |
+          set -euo pipefail
+          {
+            echo "### Deploy"
+            echo ""
+            echo "- environment: \`production\`"
+            echo "- release: ${{ steps.release.outputs.url }}"
+            echo "- artefact: \`app.zip\` (${{ needs.build.outputs.version }})"
+          } >> "$GITHUB_STEP_SUMMARY"

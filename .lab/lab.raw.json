@@ -1,0 +1,16 @@
+{
+  "result": {
+    "data": {
+      "status": "SUCCESS",
+      "message": "Lab retrieved successfully",
+      "data": {
+        "lab": {
+          "id": "e94cccd5-78ed-4c3d-a6a0-7671cc7ed269",
+          "title": "Pipeline CI/CD con GitHub Actions",
+          "markdown": "## Pipeline CI/CD con GitHub Actions\n\n### 🎯 Objetivo\n\nImplementar un pipeline básico de **CI/CD** utilizando GitHub Actions que automatice el proceso de validación y despliegue de una aplicación sencilla.\n\n### 📌 Descripción\n\nSe debe crear un repositorio en GitHub con una aplicación simple (por ejemplo, un script en Python o Node.js) y definir un workflow que se ejecute automáticamente al hacer *push*.\n\n### ⚙️ Requisitos del pipeline\n\nSe valorará que el pipeline siga principios DevOps:\n- Automatización completa\n- Separación clara de etapas\n- Uso de pasos reutilizables\n- Claridad en logs\n- Ejecución reproducible\n\n### 🔁 Trigger\n\n* El pipeline debe ejecutarse automáticamente en cada `push` a la rama principal\n\n### 📦 Entregables\n\n1. **Repositorio en GitHub**\n\n   * Código fuente\n   * Workflow definido\n\n2. **Evidencias**\n\n   * Capturas del pipeline ejecutándose\n   * Etapas build, test y deploy\n\n3. **Documento breve (1 página)**\n\n   * Explicación de cada etapa\n   * Descripción del flujo"
+        },
+        "submissions": []
+      }
+    }
+  }
+}
